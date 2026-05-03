@@ -146,43 +146,44 @@ if (registerForm) {
         agreeError.textContent = "";
 
         if (username.value.trim().length < 3) {
-            userError.textContent = "Username minimal 3 karakter.";
+            userError.textContent = "Username must be at least 3 characters long.";
             isValid = false;
         }
 
         if (!email.value.includes("@") || !email.value.includes(".")) {
-            emailError.textContent = "Email tidak valid.";
+            emailError.textContent = "Invalid email address.";
             isValid = false;
         }
 
         if (!dob.value) {
-            dobError.textContent = "Tanggal lahir wajib diisi.";
+            dobError.textContent = "Date of birth is required.";
             isValid = false;
         }
 
         if (!gender) {
-            genderError.textContent = "Pilih gender terlebih dahulu.";
+            genderError.textContent = "Select your gender first.";
             isValid = false;
         }
 
         if (password.value.length < 6) {
-            passError.textContent = "Password minimal 6 karakter.";
+            passError.textContent = "Password must be at least 6 characters long.";
             isValid = false;
         }
 
         if (confirm.value !== password.value) {
-            confirmError.textContent = "Konfirmasi password tidak sama.";
+            confirmError.textContent = "Confirm password does not match.";
             isValid = false;
         }
 
         if (!agree.checked) {
-            agreeError.textContent = "Kamu harus menyetujui terms.";
+            agreeError.textContent = "You must agree to the terms and conditions.";
             isValid = false;
         }
 
         if (isValid) {
-            alert("Register berhasil!");
+            alert("Register successful!");
             registerForm.reset();
+            window.location.href = "index.html";
         }
     });
 }
