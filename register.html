@@ -1,82 +1,80 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Register - VisualSkill</title>
-    <link rel="stylesheet" href="css/style.css">
-</head>
-<body>
-
-<header>
-    <nav class="navbar" id="navbar">
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar" id="navbar">
         <a href="index.html" class="logo" id="logoBtn">VisualSkill</a>
 
         <ul class="nav-links" id="navLinks">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="course.html">Course</a></li>
-            <li><a href="career.html">Career</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="register.html" class="btn-nav">Register</a></li>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="course.html">Course</a></li>
+          <li><a href="career.html">Career</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="register.html" class="btn-nav">Register</a></li>
         </ul>
-    </nav>
+      </nav>
 
-    <a href="#" class="logo-float" id="logoFloat">VisualSkill</a>
-</header>
+      <a href="#" class="logo-float" id="logoFloat">VisualSkill</a>
+    </header>
 
-<section class="value">
-    <form id="registerForm">
-
-        <h2>Create Account</h2>
-        <p class="form-sub">Start your 3D journey</p>
+    <section class="value">
+      <form id="registerForm">
+        <h2 style="margin-bottom: 0">Create Account</h2>
+        <p class="form-sub">Your creative journey starts here!</p>
 
         <div class="input-group">
-            <input type="text" id="username" placeholder="Username">
-            <span id="userError"></span>
+          <input type="text" id="username" placeholder="Username" />
+          <span id="userError"></span>
         </div>
 
         <div class="input-group">
-            <input type="email" id="email" placeholder="Email">
-            <span id="emailError"></span>
+          <input type="email" id="email" placeholder="Email" />
+          <span id="emailError"></span>
         </div>
 
         <div class="input-group">
-            <input type="date" id="dob">
-            <span id="dobError"></span>
+          <input type="date" id="dob" />
+          <span id="dobError"></span>
         </div>
 
         <div class="input-group gender">
-            <label><input type="radio" name="gender" value="male"> Male</label>
-            <label><input type="radio" name="gender" value="female"> Female</label>
+              <label
+                ><input type="radio" name="gender" value="male" /> Male</label>
+              <label
+                ><input type="radio" name="gender" value="female" /> Female</label
+              >
         </div>
         <span id="genderError"></span>
 
         <div class="input-group">
-            <input type="password" id="password" placeholder="Password">
-            <span id="passError"></span>
+          <input type="password" id="password" placeholder="Password" />
+          <span id="passError"></span>
         </div>
 
         <div class="input-group">
-            <input type="password" id="confirm" placeholder="Confirm Password">
-            <span id="confirmError"></span>
+          <input type="password" id="confirm" placeholder="Confirm Password" />
+          <span id="confirmError"></span>
         </div>
 
         <div class="input-group agree">
-            <label>
-                <input type="checkbox" id="agree"> I agree to terms
-            </label>
+          <label> <input type="checkbox" id="agree" /> I agree to terms </label>
         </div>
         <span id="agreeError"></span>
 
         <button type="submit" class="btn-primary">Register</button>
+      </form>
+    </section>
 
-    </form>
-</section>
+    <footer>
+      <p>© 2026 VisualSkill. All rights reserved.</p>
+    </footer>
 
-<footer>
-    <p>© 2026 VisualSkill. All rights reserved.</p>
-</footer>
-
-<script src="js/validation.js"></script>
-</body>
+    <script src="js/validation.js"></script>
+  </body>
 </html>
