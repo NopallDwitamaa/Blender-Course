@@ -1,20 +1,32 @@
 @font-face {
-    font-family: 'ClashDisplay';
-    src: url('../assets/fonts/ClashDisplay-Variable.ttf');
+    font-family: 'Clash Display';
+    src: url('../Assets/Font/ClashDisplay-Variable.woff2') format('woff2-variations'),
+         url('../Assets/Font/ClashDisplay-Variable.woff') format('woff-variations'),
+         url('../Assets/Font/ClashDisplay-Variable.ttf') format('truetype');
     font-weight: 200 700;
+    font-display: swap;
+    font-style: normal;
 }
 
 :root {
+    --font-heading: 'Clash Display', 'Poppins', sans-serif;
+    --font-body: 'Poppins', sans-serif;
+
     --bg: #06070a;
     --surface: #0f1117;
+    --surface-soft: rgba(255, 255, 255, 0.055);
     --text: #f8fafc;
     --muted: #a3a7b7;
     --muted-dark: #707684;
     --line: rgba(255, 255, 255, 0.1);
+
     --blue: #4f8cff;
     --cyan: #21d4fd;
     --green: #35f0a0;
     --pink: #ff4ecd;
+
+    --radius: 18px;
+    --shadow: 0 28px 80px rgba(0, 0, 0, 0.32);
 }
 
 * {
@@ -28,12 +40,14 @@ html {
 }
 
 body {
+    opacity: 1;
+    transition: opacity 0.35s ease;
     min-height: 100vh;
-    font-family: 'ClashDisplay', sans-serif;
+    font-family: var(--font-body);
     background:
-        radial-gradient(circle at 12% 10%, rgba(79, 140, 255, 0.18), transparent 28%),
-        radial-gradient(circle at 88% 18%, rgba(33, 212, 253, 0.13), transparent 30%),
-        radial-gradient(circle at 50% 100%, rgba(53, 240, 160, 0.08), transparent 35%),
+        radial-gradient(circle at 12% 10%, rgba(79, 140, 255, 0.16), transparent 28%),
+        radial-gradient(circle at 88% 18%, rgba(33, 212, 253, 0.12), transparent 30%),
+        radial-gradient(circle at 50% 100%, rgba(53, 240, 160, 0.07), transparent 35%),
         var(--bg);
     color: var(--text);
     overflow-x: hidden;
@@ -45,11 +59,12 @@ body::before {
     inset: 0;
     pointer-events: none;
     background-image:
-        linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
+        linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
     background-size: 64px 64px;
-    mask-image: linear-gradient(to bottom, black, transparent 80%);
-    opacity: 0.25;
+    mask-image: linear-gradient(to bottom, black, transparent 78%);
+    opacity: 0.22;
+    z-index: -1;
 }
 
 a {
@@ -94,12 +109,12 @@ a {
 .logo {
     position: relative;
     z-index: 120;
-
+    font-family: var(--font-heading);
     text-decoration: none;
     color: white;
     font-size: 18px;
-    font-weight: 750;
-    letter-spacing: 1.8px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
     white-space: nowrap;
     cursor: pointer;
 }
@@ -118,11 +133,11 @@ a {
     min-height: 54px;
     padding: 0 22px;
 
+    font-family: var(--font-heading);
     color: white;
     text-decoration: none;
     font-size: 18px;
-    font-weight: 750;
-    letter-spacing: 1.2px;
+    font-weight: 700;
 
     background: rgba(6, 7, 10, 0.88);
     border: 1px solid rgba(255, 255, 255, 0.09);
@@ -151,11 +166,9 @@ a {
     position: absolute;
     left: 50%;
     bottom: 9px;
-
     width: 5px;
     height: 5px;
     border-radius: 999px;
-
     background: var(--cyan);
     transform: translateX(-50%);
 }
@@ -169,15 +182,11 @@ a {
 
 .nav-links a {
     position: relative;
-
     text-decoration: none;
     color: var(--muted);
     font-size: 13px;
-    font-weight: 550;
-
-    transition:
-        color 0.22s ease,
-        transform 0.22s ease;
+    font-weight: 500;
+    transition: color 0.22s ease, transform 0.22s ease;
 }
 
 .nav-links a::before {
@@ -185,18 +194,13 @@ a {
     position: absolute;
     left: 50%;
     bottom: -9px;
-
     width: 5px;
     height: 5px;
     border-radius: 999px;
-
     background: var(--cyan);
     opacity: 0;
     transform: translateX(-50%) translateY(6px) scale(0.7);
-
-    transition:
-        opacity 0.22s ease,
-        transform 0.22s ease;
+    transition: opacity 0.22s ease, transform 0.22s ease;
 }
 
 .nav-links a:hover {
@@ -208,6 +212,8 @@ a {
     opacity: 1;
     transform: translateX(-50%) translateY(0) scale(1);
 }
+
+/* BUTTONS */
 
 .btn-nav,
 .btn-primary {
@@ -221,69 +227,6 @@ a {
     border-radius: 999px;
 }
 
-/* HERO */
-
-.hero {
-    position: relative;
-    min-height: 100vh;
-    display: flex;
-    align-items: center;
-    padding: 140px 8% 88px;
-    isolation: isolate;
-    background:
-        linear-gradient(90deg, rgba(6, 7, 10, 0.95) 0%, rgba(6, 7, 10, 0.75) 52%, rgba(6, 7, 10, 0.98) 100%),
-        url('../assets/images/heroo.png') center/cover no-repeat;
-}
-
-.hero::after {
-    content: "";
-    position: absolute;
-    right: 8%;
-    bottom: 12%;
-    width: 310px;
-    height: 310px;
-    z-index: -1;
-    border-radius: 999px;
-    background: conic-gradient(from 180deg, var(--cyan), var(--blue), var(--pink), var(--green), var(--cyan));
-    filter: blur(70px);
-    opacity: 0.25;
-    animation: glowPulse 5s ease-in-out infinite;
-}
-
-.hero-content {
-    max-width: 800px;
-    animation: intro 0.9s cubic-bezier(.2,.8,.2,1) both;
-}
-
-.hero h1 {
-    max-width: 850px;
-    font-size: clamp(46px, 7vw, 92px);
-    line-height: 0.94;
-    margin-bottom: 26px;
-    letter-spacing: -0.055em;
-}
-
-.hero h1 span {
-    background: linear-gradient(120deg, #ffffff 0%, #91f2ff 42%, #a7f3d0 100%);
-    -webkit-background-clip: text;
-    background-clip: text;
-    color: transparent;
-}
-
-.hero p {
-    max-width: 610px;
-    margin-bottom: 36px;
-    color: var(--muted);
-    font-size: 18px;
-    line-height: 1.75;
-}
-
-.hero-btn {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 14px;
-}
-
 .btn-primary,
 .btn-secondary {
     position: relative;
@@ -292,10 +235,13 @@ a {
     justify-content: center;
     min-height: 48px;
     padding: 13px 28px;
+    border: 0;
     border-radius: 999px;
     text-decoration: none;
+    font-family: var(--font-body);
     font-size: 14px;
-    font-weight: 650;
+    font-weight: 600;
+    cursor: pointer;
     overflow: hidden;
     transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
 }
@@ -325,6 +271,72 @@ a {
     transform: translateY(-4px);
 }
 
+/* HERO */
+
+.hero {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 140px 8% 88px;
+    isolation: isolate;
+    background:
+        linear-gradient(90deg, rgba(6, 7, 10, 0.96) 0%, rgba(6, 7, 10, 0.75) 52%, rgba(6, 7, 10, 0.98) 100%),
+        url('../assets/images/heroo.png') center/cover no-repeat;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    right: 8%;
+    bottom: 12%;
+    width: 310px;
+    height: 310px;
+    z-index: -1;
+    border-radius: 999px;
+    background: conic-gradient(from 180deg, var(--cyan), var(--blue), var(--pink), var(--green), var(--cyan));
+    filter: blur(70px);
+    opacity: 0.2;
+    animation: glowPulse 5s ease-in-out infinite;
+}
+
+.hero-content {
+    max-width: 800px;
+    animation: intro 0.9s cubic-bezier(.2,.8,.2,1) both;
+}
+
+.hero h1 {
+    max-width: 850px;
+    margin-bottom: 26px;
+    font-family: var(--font-heading);
+    font-size: clamp(44px, 7vw, 90px);
+    font-weight: 700;
+    line-height: 0.98;
+    letter-spacing: -0.03em;
+}
+
+.hero h1 span {
+    background: linear-gradient(120deg, #ffffff 0%, #91f2ff 42%, #a7f3d0 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.hero p {
+    max-width: 610px;
+    margin-bottom: 36px;
+    color: var(--muted);
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 1.8;
+}
+
+.hero-btn {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
 /* SECTIONS */
 
 .value,
@@ -346,9 +358,23 @@ a {
 .cta h2 {
     max-width: 760px;
     margin: 0 auto 58px;
+    font-family: var(--font-heading);
     font-size: clamp(32px, 4vw, 52px);
-    line-height: 1.05;
-    letter-spacing: -0.04em;
+    font-weight: 700;
+    line-height: 1.1;
+    letter-spacing: -0.025em;
+}
+
+.value > p,
+.courses > p,
+.career > p,
+.testimonial > p,
+.cta > p {
+    max-width: 680px;
+    margin: -36px auto 0;
+    color: var(--muted);
+    font-size: 16px;
+    line-height: 1.8;
 }
 
 .value-container,
@@ -364,8 +390,9 @@ a {
 .course-card {
     position: relative;
     width: min(100%, 330px);
+    min-height: 190px;
     padding: 34px;
-    border-radius: 16px;
+    border-radius: var(--radius);
     background: linear-gradient(180deg, rgba(255, 255, 255, 0.075), rgba(255, 255, 255, 0.028));
     border: 1px solid var(--line);
     box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.06);
@@ -387,10 +414,10 @@ a {
 
 .value-box:hover,
 .course-card:hover {
-    transform: translateY(-12px);
+    transform: translateY(-10px);
     border-color: rgba(33, 212, 253, 0.34);
     background: linear-gradient(180deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.035));
-    box-shadow: 0 28px 80px rgba(0, 0, 0, 0.32);
+    box-shadow: var(--shadow);
 }
 
 .value-box:hover::before,
@@ -401,8 +428,10 @@ a {
 .value-box h3,
 .course-card h3 {
     margin-bottom: 12px;
+    font-family: var(--font-heading);
     font-size: 22px;
-    letter-spacing: -0.02em;
+    font-weight: 650;
+    letter-spacing: -0.01em;
 }
 
 .value-box p,
@@ -411,8 +440,11 @@ a {
 .career p {
     color: var(--muted);
     font-size: 15px;
+    font-weight: 400;
     line-height: 1.75;
 }
+
+/* SHOWCASE */
 
 .showcase {
     background: linear-gradient(180deg, transparent, rgba(255, 255, 255, 0.03), transparent);
@@ -432,9 +464,13 @@ a {
     position: relative;
     width: min(100%, 370px);
     height: 236px;
-    border-radius: 16px;
+    display: grid;
+    place-items: center;
+    border-radius: var(--radius);
     overflow: hidden;
     border: 1px solid var(--line);
+    color: rgba(255, 255, 255, 0.8);
+    font-weight: 700;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
 
@@ -457,28 +493,7 @@ a {
     box-shadow: 0 30px 90px rgba(33, 212, 253, 0.18);
 }
 
-.before::after,
-.after::after {
-    position: absolute;
-    left: 18px;
-    bottom: 18px;
-    padding: 8px 13px;
-    border-radius: 999px;
-    background: rgba(6, 7, 10, 0.5);
-    border: 1px solid rgba(255, 255, 255, 0.12);
-    color: rgba(255, 255, 255, 0.86);
-    font-size: 12px;
-    font-weight: 650;
-    backdrop-filter: blur(12px);
-}
-
-.before::after {
-    content: "Before";
-}
-
-.after::after {
-    content: "After";
-}
+/* PAGE-SPECIFIC SECTIONS */
 
 .career {
     background:
@@ -500,6 +515,7 @@ a {
     display: block;
     margin-bottom: 10px;
     color: rgba(33, 212, 253, 0.5);
+    font-family: var(--font-heading);
     font-size: 90px;
     line-height: 0.8;
 }
@@ -516,14 +532,88 @@ a {
         var(--bg);
 }
 
+/* REGISTER FORM */
+
+#registerForm {
+    width: min(100%, 560px);
+    margin: 0 auto;
+    padding: 34px;
+    display: grid;
+    gap: 14px;
+    text-align: left;
+    border-radius: 22px;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.075), rgba(255, 255, 255, 0.028));
+    border: 1px solid var(--line);
+    box-shadow: var(--shadow);
+    backdrop-filter: blur(14px);
+}
+
+#registerForm input[type="text"],
+#registerForm input[type="email"],
+#registerForm input[type="date"],
+#registerForm input[type="password"] {
+    width: 100%;
+    min-height: 52px;
+    padding: 0 16px;
+    border: 1px solid rgba(255, 255, 255, 0.11);
+    border-radius: 14px;
+    outline: none;
+    background: rgba(255, 255, 255, 0.055);
+    color: white;
+    font-family: var(--font-body);
+    font-size: 14px;
+    transition: border-color 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+}
+
+#registerForm input::placeholder {
+    color: rgba(255, 255, 255, 0.45);
+}
+
+#registerForm input:focus {
+    border-color: rgba(33, 212, 253, 0.55);
+    background: rgba(255, 255, 255, 0.08);
+    box-shadow: 0 0 0 4px rgba(33, 212, 253, 0.08);
+}
+
+#registerForm div,
+#registerForm label {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--muted);
+    font-size: 14px;
+}
+
+#registerForm input[type="radio"],
+#registerForm input[type="checkbox"] {
+    accent-color: var(--cyan);
+}
+
+#registerForm span {
+    min-height: 16px;
+    color: #ff7a90;
+    font-size: 12px;
+    line-height: 1.3;
+}
+
+#registerForm button {
+    margin-top: 8px;
+}
+
+.form-sub {
+    text-align: center;
+    font-size: 13px;
+    color: rgba(255,255,255,0.55);
+    margin-bottom: 24px;
+    letter-spacing: 0.2px;
+}
+
 footer {
     padding: 42px 8%;
     text-align: center;
     color: var(--muted-dark);
     border-top: 1px solid rgba(255, 255, 255, 0.075);
 }
-
-/* ANIMATION */
 
 @keyframes intro {
     from {
@@ -540,12 +630,12 @@ footer {
 @keyframes glowPulse {
     0%, 100% {
         transform: scale(1);
-        opacity: 0.22;
+        opacity: 0.2;
     }
 
     50% {
         transform: scale(1.12);
-        opacity: 0.35;
+        opacity: 0.32;
     }
 }
 
@@ -602,6 +692,11 @@ footer {
         transform: translate3d(-50%, -148px, 0);
     }
 
+    .logo,
+    .logo-float {
+        font-size: 16px;
+    }
+
     .logo-float {
         top: 14px;
         min-width: 112px;
@@ -628,8 +723,8 @@ footer {
     }
 
     .hero h1 {
-        font-size: 43px;
-        letter-spacing: -0.04em;
+        font-size: 42px;
+        letter-spacing: -0.025em;
     }
 
     .hero p {
@@ -642,7 +737,8 @@ footer {
     }
 
     .value-box,
-    .course-card {
+    .course-card,
+    #registerForm {
         padding: 28px;
     }
 
@@ -651,3 +747,4 @@ footer {
         height: 220px;
     }
 }
+
