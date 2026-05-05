@@ -379,6 +379,7 @@ a {
 
 .value-container,
 .course-container,
+.choose-container,
 .showcase-container {
     display: flex;
     justify-content: center;
@@ -387,6 +388,7 @@ a {
 }
 
 .value-box,
+.choose-card,
 .course-card {
     position: relative;
     width: min(100%, 330px);
@@ -402,6 +404,7 @@ a {
 }
 
 .value-box::before,
+.choose-card::before,
 .course-card::before {
     content: "";
     position: absolute;
@@ -413,6 +416,7 @@ a {
 }
 
 .value-box:hover,
+.choose-card:hover,
 .course-card:hover {
     transform: translateY(-10px);
     border-color: rgba(33, 212, 253, 0.34);
@@ -421,11 +425,13 @@ a {
 }
 
 .value-box:hover::before,
+.choose-card:hover::before,
 .course-card:hover::before {
     opacity: 1;
 }
 
 .value-box h3,
+.choose-card h3,
 .course-card h3 {
     margin-bottom: 12px;
     font-family: var(--font-heading);
@@ -435,6 +441,7 @@ a {
 }
 
 .value-box p,
+.choose-card p,
 .course-card p,
 .showcase p,
 .career p {
@@ -737,6 +744,7 @@ footer {
     }
 
     .value-box,
+    .choose-card,
     .course-card,
     #registerForm {
         padding: 28px;

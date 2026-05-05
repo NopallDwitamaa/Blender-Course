@@ -1,50 +1,166 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>About - VisualSkill</title>
-    <link rel="stylesheet" href="css/style.css">
-</head>
-<body>
-
-<header>
-    <nav class="navbar" id="navbar">
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <header>
+      <nav class="navbar" id="navbar">
         <a href="index.html" class="logo" id="logoBtn">VisualSkill</a>
 
         <ul class="nav-links" id="navLinks">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="course.html">Course</a></li>
-            <li><a href="career.html">Career</a></li>
-            <li><a href="about.html">About</a></li>
-            <li><a href="register.html" class="btn-nav">Register</a></li>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="course.html">Course</a></li>
+          <li><a href="career.html">Career</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="register.html" class="btn-nav">Register</a></li>
         </ul>
-    </nav>
+      </nav>
 
-    <a href="#" class="logo-float" id="logoFloat">VisualSkill</a>
-</header>
+      <a href="#" class="logo-float" id="logoFloat">VisualSkill</a>
+    </header>
 
-<!-- <section class="hero">
-    <div class="hero-content">
-        <h1>About <span>VisualSkill</span></h1>
-        <p>A platform dedicated to helping people master Blender 3D.</p>
-    </div>
-</section> -->
+    <section
+      class="hero"
+      style="
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 80vh;
+        text-align: center;
+      "
+    >
+      <div class="hero-content" style="max-width: 500px">
+        <h1>Empowering creativity <span>through 3D design.</span></h1>
+        <p>
+          We help aspiring creators master Blender and turn their ideas into
+          stunning visual experiences.
+        </p>
+        <div
+          class="hero-btn"
+          style="
+            margin-top: 10px;
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+          "
+        >
+          <a href="career.html" class="btn-primary">Looking for careers?</a>
+        </div>
+      </div>
+    </section>
 
-<section class="value">
-    <h2>Our Vision</h2>
-    <p>To become a leading platform for 3D learning worldwide.</p>
-</section>
+    <!-- <section class="value" style="text-align: center; padding: 40px 20px;">
+      <h2>Our Vision</h2>
+      <p>To become a leading platform for 3D learning worldwide.</p>
+    </section> -->
 
-<section class="value">
-    <h2>Our Mission</h2>
-    <p>Provide practical, industry-ready Blender education.</p>
-</section>
+    <section
+      class="value"
+      style="
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 30px;
+        padding: 80px 10px;
+        flex-wrap: wrap;
+      "
+    >
+      <div style="flex: 1; min-width: 300px">
+        <h2>Our Mission</h2>
+        <p>
+          Our mission is to make high-quality Blender education accessible to everyone, regardless of background or experience. We aim to empower aspiring creators with the skills, confidence, and creative mindset needed to turn ideas into impactful 3D visuals.
+        </p>
+      </div>
+      <div style="flex: 1; min-width: 300px">
+        <img
+          src="./Assets/images/aboutimage1.jpg"
+          style="width: 100%; border-radius: 12px"
+        />
+      </div>
+    </section>
 
-<footer>
-    <p>© 2026 VisualSkill. All rights reserved.</p>
-</footer>
+    <section
+      class="value"
+      style="
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 50px;
+        padding: 80px 20px;
+        flex-wrap: wrap;
+      "
+    >
+      <div style="flex: 1; max-width: 500px;">
+        <img
+          src="./Assets/images/aboutimage2.jpg"
+          style="width: 100%; border-radius: 12px"
+        />
+      </div>
+      <div style="flex: 1; min-width: 300px">
+        <h2>What We Do</h2>
+        <p>
+          We provide structured, hands-on Blender courses designed to guide you from beginner to advanced level.Through project-based learning, you will create real 3D works from modeling and animation to lighting and rendering while building a strong portfolio along the way.
+        </p>
+      </div>
+    </section>
 
-<script src="js/validation.js"></script>
-</body>
+    <section
+      class="value"
+      style="
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 80px 20px;
+        text-align: center;
+      "
+    >
+      <div class="choose-container">
+        <h2 style="margin-bottom: 40px" >Why Choose Us</h2>
+
+        <div
+          style="
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            flex-wrap: wrap;
+            
+          "
+        >
+          <div class="choose-card" style="width: 280px; ">
+            <h3>Beginner Friendly</h3>
+            <p>Easy to follow step-by-step learning path.</p>
+          </div>
+
+          <div class="choose-card" style="width: 280px">
+            <h3>Project Based</h3>
+            <p>Learn by building real 3D projects.</p>
+          </div>
+
+          <div class="choose-card" style="width: 280px">
+            <h3>Industry Skills</h3>
+            <p>Gain practical skills for real-world use.</p>
+          </div>
+
+          <div class="choose-card" style="width: 280px">
+            <h3>Structured Learning Path</h3>
+            <p>
+              Follow a clear roadmap from beginner to advanced without
+              confusion.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2026 VisualSkill. All rights reserved.</p>
+    </footer>
+
+    <script src="js/validation.js"></script>
+  </body>
 </html>
