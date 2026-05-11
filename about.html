@@ -5,8 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>About - VisualSkill</title>
     <link rel="stylesheet" href="css/style.css" />
+    <script src="js/validation.js" defer></script>
   </head>
+
   <body>
+    <div class="page-transition" aria-hidden="true"></div>
     <header>
       <nav class="navbar" id="navbar">
         <a href="index.html" class="logo" id="logoBtn">VisualSkill</a>
@@ -23,144 +26,131 @@
       <a href="#" class="logo-float" id="logoFloat">VisualSkill</a>
     </header>
 
-    <section
-      class="hero"
-      style="
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        min-height: 80vh;
-        text-align: center;
-      "
-    >
-      <div class="hero-content" style="max-width: 500px">
-        <h1>Empowering creativity <span>through 3D design.</span></h1>
-        <p>
-          We help aspiring creators master Blender and turn their ideas into
-          stunning visual experiences.
-        </p>
-        <div
-          class="hero-btn"
-          style="
-            margin-top: 10px;
-            display: flex;
-            gap: 20px;
-            justify-content: center;
-          "
-        >
-          <a href="career.html" class="btn-primary">Looking for careers?</a>
+    <main>
+      <section class="page-hero page-hero-center about-hero section-reveal">
+        <div class="page-hero-content">
+          <p class="hero-eyebrow">About VisualSkill</p>
+          <h1>Empowering creativity <span>through 3D design.</span></h1>
+          <p>
+            We help aspiring creators master Blender and turn their ideas into
+            stunning visual experiences.
+          </p>
+
+          <div class="hero-btn page-center-btn">
+            <a href="career.html" class="btn-primary">Looking for Careers?</a>
+          </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- <section class="value" style="text-align: center; padding: 40px 20px;">
-      <h2>Our Vision</h2>
-      <p>To become a leading platform for 3D learning worldwide.</p>
-    </section> -->
+      <section class="split-section section-reveal">
+        <div class="split-text">
+          <h2>Our Mission</h2>
+          <p>
+            Our mission is to make high-quality Blender education accessible to
+            everyone. We empower aspiring creators with the skills, confidence,
+            and creative mindset needed to turn ideas into impactful 3D visuals.
+          </p>
+        </div>
 
-    <section
-      class="value"
-      style="
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        gap: 30px;
-        padding: 80px 10px;
-        flex-wrap: wrap;
-      "
-    >
-      <div style="flex: 1; min-width: 300px">
-        <h2>Our Mission</h2>
-        <p>
-          Our mission is to make high-quality Blender education accessible to everyone, regardless of background or experience. We aim to empower aspiring creators with the skills, confidence, and creative mindset needed to turn ideas into impactful 3D visuals.
-        </p>
-      </div>
-      <div style="flex: 1; min-width: 300px">
-        <img
-          src="./Assets/images/aboutimage1.jpg"
-          style="width: 100%; border-radius: 12px"
-        />
-      </div>
-    </section>
+        <figure class="image-frame">
+          <img
+            src="Assets/images/aboutimage1.jpg"
+            alt="3D creative learning workspace"
+          />
+        </figure>
+      </section>
 
-    <section
-      class="value"
-      style="
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        gap: 50px;
-        padding: 80px 20px;
-        flex-wrap: wrap;
-      "
-    >
-      <div style="flex: 1; max-width: 500px;">
-        <img
-          src="./Assets/images/aboutimage2.jpg"
-          style="width: 100%; border-radius: 12px"
-        />
-      </div>
-      <div style="flex: 1; min-width: 300px">
-        <h2>What We Do</h2>
-        <p>
-          We provide structured, hands-on Blender courses designed to guide you from beginner to advanced level.Through project-based learning, you will create real 3D works from modeling and animation to lighting and rendering while building a strong portfolio along the way.
-        </p>
-      </div>
-    </section>
+      <section class="split-section split-reverse section-reveal">
+        <figure class="image-frame">
+          <img
+            src="Assets/images/aboutimage2.jpg"
+            alt="Blender 3D project preview"
+          />
+        </figure>
 
-    <section
-      class="value"
-      style="
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        justify-content: center;
-        padding: 80px 20px;
-        text-align: center;
-      "
-    >
-      <div class="choose-container">
-        <h2 style="margin-bottom: 40px" >Why Choose Us</h2>
+        <div class="split-text">
+          <h2>What We Do</h2>
+          <p>
+            We provide structured, hands-on Blender courses designed to guide
+            you from beginner to advanced level through modeling, animation,
+            lighting, rendering, and portfolio-focused projects.
+          </p>
+        </div>
+      </section>
 
-        <div
-          style="
-            display: flex;
-            justify-content: center;
-            gap: 10px;
-            flex-wrap: wrap;
-            
-          "
-        >
-          <div class="choose-card" style="width: 280px; ">
+      <section class="value section-reveal">
+        <h2>Why Choose Us</h2>
+
+        <div class="value-container">
+          <article class="choose-card">
             <h3>Beginner Friendly</h3>
             <p>Easy to follow step-by-step learning path.</p>
-          </div>
+          </article>
 
-          <div class="choose-card" style="width: 280px">
+          <article class="choose-card">
             <h3>Project Based</h3>
             <p>Learn by building real 3D projects.</p>
-          </div>
+          </article>
 
-          <div class="choose-card" style="width: 280px">
+          <article class="choose-card">
             <h3>Industry Skills</h3>
             <p>Gain practical skills for real-world use.</p>
-          </div>
+          </article>
 
-          <div class="choose-card" style="width: 280px">
-            <h3>Structured Learning Path</h3>
-            <p>
-              Follow a clear roadmap from beginner to advanced without
-              confusion.
-            </p>
+          <article class="choose-card">
+            <h3>Structured Path</h3>
+            <p>Follow a clear roadmap from beginner to advanced.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a href="index.html" class="footer-logo">
+            <span class="footer-mark">V</span>
+            <span>VisualSkill</span>
+          </a>
+
+          <p>
+            Premium Blender learning platform for building 3D skills, portfolio
+            projects, and creative careers.
+          </p>
+
+          <div class="footer-social">
+            <a href="#" aria-label="Discord">D</a>
+            <a href="#" aria-label="YouTube">Y</a>
           </div>
         </div>
+
+        <div class="footer-column">
+          <h3>Company</h3>
+          <a href="course.html">Courses</a>
+          <a href="career.html">Career</a>
+          <a href="about.html">About</a>
+          <a href="register.html">Register</a>
+        </div>
+
+        <div class="footer-column">
+          <h3>Learning</h3>
+          <a href="course-detail.html?course=blender-beginner"
+            >Blender Beginner</a
+          >
+          <a href="course-detail.html?course=hard-surface">Hard Surface</a>
+          <a href="course-detail.html?course=lighting-rendering">Lighting</a>
+          <a href="course-detail.html?course=environment-design">Environment</a>
+        </div>
+
+        <div class="footer-discord">
+          <h3>Community</h3>
+          <a href="#" class="footer-discord-btn">Join Discord</a>
+        </div>
       </div>
-    </section>
 
-    <footer>
-      <p>© 2026 VisualSkill. All rights reserved.</p>
+      <div class="footer-bottom">
+        <p>© 2026 VisualSkill. All rights reserved.</p>
+      </div>
     </footer>
-
-    <script src="js/validation.js"></script>
   </body>
 </html>

@@ -5,8 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>VisualSkill</title>
     <link rel="stylesheet" href="css/style.css" />
+    <script src="js/validation.js" defer></script>
+    <script src="js/slider.js" defer></script>
   </head>
+
   <body>
+    <div class="page-transition" aria-hidden="true"></div>
     <header>
       <nav class="navbar" id="navbar">
         <a href="index.html" class="logo" id="logoBtn">VisualSkill</a>
@@ -23,133 +27,363 @@
       <a href="#" class="logo-float" id="logoFloat">VisualSkill</a>
     </header>
 
-    <section class="hero">
-      <div class="hero-content">
-        <h1>Upgrade Your 3D Skills with <span>Blender</span></h1>
+    <main>
+      <section class="hero section-reveal">
+        <div class="hero-content">
+          <p class="hero-eyebrow">Blender Learning Platform</p>
+
+          <h1>
+            Upgrade Your 3D Skills with
+            <span class="rotating-word" id="rotatingWord">Blender</span>
+          </h1>
+
+          <p>
+            Learn modeling, lighting, and animation through practical projects
+            built for future 3D artists.
+          </p>
+
+          <div class="hero-btn">
+            <a href="course.html" class="btn-primary">Explore Courses</a>
+            <a href="register.html" class="btn-secondary">Get Started</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="course-access section-reveal">
+        <a
+          href="course.html"
+          class="access-card"
+          id="accessCard"
+          aria-label="Open courses"
+        >
+          <div class="access-copy">
+            <p class="hero-eyebrow">Course Access</p>
+            <h2>Supercharging <span>3D skills.</span></h2>
+            <p>
+              Tap the VisualSkill pass to unlock structured Blender courses and
+              build portfolio-ready projects.
+            </p>
+          </div>
+
+          <div class="access-scene">
+            <div class="access-floor">
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+
+            <div class="access-pass access-pass-back">
+              <div class="qr-mark"></div>
+            </div>
+
+            <div class="access-pass access-pass-front">
+              <div class="pass-arrow"></div>
+              <p>VisualSkill Pass</p>
+              <div class="barcode"></div>
+            </div>
+          </div>
+        </a>
+      </section>
+
+      <section class="value section-reveal">
+        <h2>Why VisualSkill?</h2>
+
+        <div class="value-container">
+          <article class="value-box">
+            <div class="card-image">
+              <img
+                src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1200&auto=format&fit=crop"
+                alt="Industry Ready"
+                loading="lazy"
+              />
+            </div>
+
+            <div class="value-box-content">
+              <h3>Industry Ready</h3>
+              <p>Learn real 3D workflows used by professionals.</p>
+            </div>
+          </article>
+          <article class="value-box">
+            <div class="card-image">
+              <img
+                src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1200&auto=format&fit=crop"
+                alt="Hands-on Projects"
+                loading="lazy"
+              />
+            </div>
+
+            <div class="value-box-content">
+              <h3>Hands-on Projects</h3>
+              <p>Build your portfolio with real Blender projects.</p>
+            </div>
+          </article>
+          <article class="value-box">
+            <div class="card-image">
+              <img
+                src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1200&auto=format&fit=crop"
+                alt="Beginner Friendly"
+                loading="lazy"
+              />
+            </div>
+
+            <div class="value-box-content">
+              <h3>Beginner Friendly</h3>
+              <p>Start from zero and grow step by step.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="courses section-reveal">
+        <h2>Popular Blender Courses</h2>
+
+        <div class="course-container">
+          <article class="course-card">
+            <div class="card-image">
+              <img
+                src="https://images.unsplash.com/photo-1535223289827-42f1e9919769?q=80&w=1200&auto=format&fit=crop"
+                alt="Blender Beginner"
+                loading="lazy"
+              />
+            </div>
+
+            <div class="course-card-content">
+              <h3>Blender Beginner</h3>
+              <p>Start your 3D journey with basic tools and modeling.</p>
+            </div>
+          </article>
+          <article class="course-card">
+            <div class="card-image">
+              <img
+                src="https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1200&auto=format&fit=crop"
+                alt="Hard Surface"
+                loading="lazy"
+              />
+            </div>
+
+            <div class="course-card-content">
+              <h3>Hard Surface Modeling</h3>
+              <p>Create detailed mechanical and complex objects.</p>
+            </div>
+          </article>
+          <article class="course-card">
+            <div class="card-image">
+              <img
+                src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?q=80&w=1200&auto=format&fit=crop"
+                alt="Lighting"
+                loading="lazy"
+              />
+            </div>
+
+            <div class="course-card-content">
+              <h3>Lighting & Rendering</h3>
+              <p>Produce cinematic and realistic lighting.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="showcase section-reveal">
+        <h2>From Basic to Cinematic</h2>
+        <p>See how your skills improve with VisualSkill.</p>
+
+        <div class="showcase-container">
+          <div class="before" aria-label="Basic 3D result"></div>
+          <div class="after" aria-label="Cinematic 3D result"></div>
+        </div>
+      </section>
+
+      <section class="career section-reveal">
+        <h2>Start Your 3D Career</h2>
+        <p>Become a 3D artist, environment designer, or visual creator.</p>
+        <a href="career.html" class="btn-primary">Explore Career</a>
+      </section>
+
+      <section class="customer-say section-reveal">
+        <div class="customer-heading">
+          <div>
+            <h2>What our <span>customers</span> say</h2>
+            <p>
+              We are trusted by learners who use VisualSkill to build
+              portfolio-ready 3D projects.
+            </p>
+          </div>
+
+          <div class="rating-pill">
+            <strong>★★★★★</strong>
+            <span>4.9/5 from students</span>
+          </div>
+        </div>
+
+        <div class="customer-layout">
+          <article class="featured-review">
+            <div class="stars">★★★★★</div>
+            <p>
+              "VisualSkill helped me understand Blender faster. The lessons are
+              clear, the projects are practical, and now I finally have work I
+              can put in my portfolio."
+            </p>
+
+            <div class="review-user">
+              <span>A</span>
+              <div>
+                <strong>Andi Pratama</strong>
+                <small>Blender Beginner</small>
+              </div>
+            </div>
+          </article>
+
+          <div class="review-stream">
+            <div class="review-track-vertical">
+              <article class="mini-review">
+                <div class="stars">★★★★★</div>
+                <p>"The projects are very useful for my portfolio."</p>
+                <strong>Sinta</strong>
+              </article>
+
+              <article class="mini-review">
+                <div class="stars">★★★★★</div>
+                <p>"Easy to follow even for complete beginners."</p>
+                <strong>Budi</strong>
+              </article>
+
+              <article class="mini-review">
+                <div class="stars">★★★★★</div>
+                <p>"The rendering module made my work look much better."</p>
+                <strong>Raka</strong>
+              </article>
+
+              <article class="mini-review">
+                <div class="stars">★★★★★</div>
+                <p>"Clear structure and professional-looking results."</p>
+                <strong>Naya</strong>
+              </article>
+
+              <article class="mini-review">
+                <div class="stars">★★★★★</div>
+                <p>"The projects are very useful for my portfolio."</p>
+                <strong>Sinta</strong>
+              </article>
+
+              <article class="mini-review">
+                <div class="stars">★★★★★</div>
+                <p>"Easy to follow even for complete beginners."</p>
+                <strong>Budi</strong>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="home-faq section-reveal">
+        <div class="faq-heading">
+          <h2>Frequently asked <span>questions</span></h2>
+          <p>These are the most commonly asked questions.</p>
+        </div>
+
+        <div class="faq-tabs">
+          <span>General</span>
+          <span class="is-active">Technical</span>
+          <span>Learning</span>
+        </div>
+
+        <div class="faq-list">
+          <details>
+            <summary>Do I need Blender experience?</summary>
+            <p>
+              No. VisualSkill starts from beginner-friendly lessons and
+              gradually moves into advanced projects.
+            </p>
+          </details>
+
+          <details>
+            <summary>Will I build portfolio projects?</summary>
+            <p>
+              Yes. Every course is project-based so you can create real visual
+              work for your portfolio.
+            </p>
+          </details>
+
+          <details>
+            <summary>Can I learn rendering and animation?</summary>
+            <p>
+              Yes. The learning path includes modeling, materials, lighting,
+              rendering, and animation basics.
+            </p>
+          </details>
+        </div>
+      </section>
+
+      <section class="community-cta section-reveal">
+        <div class="community-badge">V</div>
+        <p class="hero-eyebrow">Join the community</p>
+        <h2>Become part of the <span>VisualSkill community</span></h2>
         <p>
-          Learn modeling, lighting, and animation to become a professional 3D
-          artist.
+          Get learning updates, project previews, and creative Blender
+          resources.
         </p>
 
-        <div class="hero-btn">
-          <a href="course.html" class="btn-primary">Explore Courses</a>
-          <a href="register.html" class="btn-secondary">Get Started</a>
-        </div>
-      </div>
-    </section>
-
-    <section class="value">
-      <h2>Why VisualSkill?</h2>
-
-      <div class="value-container">
-        <div class="value-box">
-          <h3>Industry Ready</h3>
-          <p>Learn real 3D workflows used by professionals.</p>
+        <div class="community-tags">
+          <span>Blender</span>
+          <span>3D Projects</span>
+          <span>Portfolio</span>
         </div>
 
-        <div class="value-box">
-          <h3>Hands-on Projects</h3>
-          <p>Build your portfolio with real Blender projects.</p>
-        </div>
+        <a href="register.html" class="btn-primary">Join VisualSkill</a>
+      </section>
 
-        <div class="value-box">
-          <h3>Beginner Friendly</h3>
-          <p>Start from zero and grow step by step.</p>
-        </div>
-      </div>
-    </section>
+      <section class="cta section-reveal">
+        <h2>Ready to Level Up Your Skills?</h2>
+        <a href="register.html" class="btn-primary">Join Now</a>
+      </section>
+    </main>
 
-    <section class="courses">
-      <h2>Popular Blender Courses</h2>
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <a href="index.html" class="footer-logo">
+            <span class="footer-mark">V</span>
+            <span>VisualSkill</span>
+          </a>
 
-      <div class="course-container">
-        <div class="course-card">
-          <h3>Blender Beginner</h3>
-          <p>Start your 3D journey with basic tools and modeling.</p>
-        </div>
+          <p>
+            Premium Blender learning platform for building 3D skills, portfolio
+            projects, and creative careers.
+          </p>
 
-        <div class="course-card">
-          <h3>Hard Surface Modeling</h3>
-          <p>Create detailed mechanical and complex objects.</p>
-        </div>
-
-        <div class="course-card">
-          <h3>Lighting & Rendering</h3>
-          <p>Produce cinematic and realistic lighting.</p>
-        </div>
-      </div>
-    </section>
-
-    <section class="showcase">
-      <h2>From Basic to Cinematic</h2>
-      <p>See how your skills improve with VisualSkill.</p>
-
-      <div class="showcase-container">
-        <div class="before"></div>
-        <div class="after"></div>
-      </div>
-    </section>
-
-    <section class="career">
-      <h2>Start Your 3D Career</h2>
-      <p>Become a 3D artist, environment designer, or visual creator.</p>
-      <a href="career.html" class="btn-primary">Explore Career</a>
-    </section>
-
-    <section class="testimonial">
-      <h2>What People Say</h2>
-
-      <div style="overflow: hidden; max-width: 800px; margin: auto">
-        <div id="slider" style="display: flex; transition: 0.5s">
-          <div
-            style="
-              min-width: 100%;
-              padding: 30px;
-              border: 1px solid rgba(255, 255, 255, 0.1);
-              border-radius: 12px;
-            "
-          >
-            <p>"This course helped me understand Blender from zero!"</p>
-            <strong>- Andi</strong>
-          </div>
-
-          <div
-            style="
-              min-width: 100%;
-              padding: 30px;
-              border: 1px solid rgba(255, 255, 255, 0.08);
-              border-radius: 12px;
-            "
-          >
-            <p>"The projects are super helpful for my portfolio."</p>
-            <strong>- Sinta</strong>
-          </div>
-
-          <div
-            style="
-              min-width: 100%;
-              padding: 30px;
-              border: 1px solid rgba(255, 255, 255, 0.08);
-              border-radius: 12px;
-            "
-          >
-            <p>"Easy to follow and very beginner friendly."</p>
-            <strong>- Budi</strong>
+          <div class="footer-social">
+            <a href="#" aria-label="Discord">D</a>
+            <a href="#" aria-label="YouTube">Y</a>
           </div>
         </div>
+
+        <div class="footer-column">
+          <h3>Company</h3>
+          <a href="course.html">Courses</a>
+          <a href="career.html">Career</a>
+          <a href="about.html">About</a>
+          <a href="register.html">Register</a>
+        </div>
+
+        <div class="footer-column">
+          <h3>Learning</h3>
+          <a href="course-detail.html?course=blender-beginner"
+            >Blender Beginner</a
+          >
+          <a href="course-detail.html?course=hard-surface">Hard Surface</a>
+          <a href="course-detail.html?course=lighting-rendering">Lighting</a>
+          <a href="course-detail.html?course=environment-design">Environment</a>
+        </div>
+
+        <div class="footer-discord">
+          <h3>Community</h3>
+          <a href="#" class="footer-discord-btn">Join Discord</a>
+        </div>
       </div>
-    </section>
 
-    <section class="cta">
-      <h2>Ready to Level Up Your Skills?</h2>
-      <a href="register.html" class="btn-primary">Join Now</a>
-    </section>
-
-    <footer>
-      <p>© 2026 VisualSkill. All rights reserved.</p>
+      <div class="footer-bottom">
+        <p>© 2026 VisualSkill. All rights reserved.</p>
+      </div>
     </footer>
-
-    <script src="js/validation.js"></script>
-    <script src="js/slider.js"></script>
   </body>
 </html>
