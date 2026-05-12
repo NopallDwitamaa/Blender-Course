@@ -5,14 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>VisualSkill</title>
     <link rel="stylesheet" href="css/style.css" />
-    <script src="js/validation.js" defer></script>
-    <script src="js/slider.js" defer></script>
+    <script src="js/main.js" defer></script>
   </head>
 
   <body>
     <div class="page-transition" aria-hidden="true"></div>
     <header>
-      <nav class="navbar" id="navbar">
+      <nav class="navbar" id="navbar" aria-label="Main navigation">
         <a href="index.html" class="logo" id="logoBtn">VisualSkill</a>
 
         <ul class="nav-links" id="navLinks">
@@ -24,8 +23,35 @@
         </ul>
       </nav>
 
-      <a href="#" class="logo-float" id="logoFloat">VisualSkill</a>
+      <a href="index.html" class="logo-float" id="logoFloat">VisualSkill</a>
     </header>
+
+    <aside class="social-rail" aria-label="VisualSkill social links">
+      <a
+        href="https://discord.gg/H4Hcwb9HX"
+        target="_blank"
+        rel="noopener"
+        aria-label="Join Discord"
+      >
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path
+            d="M20.32 4.37a19.8 19.8 0 0 0-4.89-1.53.07.07 0 0 0-.08.04c-.21.38-.45.88-.62 1.27a18.27 18.27 0 0 0-5.43 0c-.17-.4-.42-.9-.63-1.27a.08.08 0 0 0-.08-.04 19.74 19.74 0 0 0-4.9 1.53.07.07 0 0 0-.03.03C.53 9.06-.32 13.58.1 18.04a.08.08 0 0 0 .03.06 19.9 19.9 0 0 0 6 3.03.08.08 0 0 0 .09-.03c.46-.62.87-1.27 1.23-1.96a.08.08 0 0 0-.05-.11 12.96 12.96 0 0 1-1.87-.9.08.08 0 0 1-.01-.13c.13-.1.26-.2.38-.3a.08.08 0 0 1 .08-.01c3.93 1.8 8.18 1.8 12.07 0a.08.08 0 0 1 .09.01c.12.1.25.2.38.3a.08.08 0 0 1-.01.13c-.6.35-1.23.65-1.87.9a.08.08 0 0 0-.05.11c.36.69.77 1.34 1.23 1.96a.08.08 0 0 0 .09.03 19.87 19.87 0 0 0 6.01-3.03.08.08 0 0 0 .03-.06c.5-5.16-.84-9.64-3.55-13.62a.06.06 0 0 0-.03-.03ZM8.02 15.33c-1.18 0-2.15-1.08-2.15-2.4 0-1.33.95-2.4 2.15-2.4 1.2 0 2.16 1.08 2.15 2.4 0 1.32-.96 2.4-2.15 2.4Zm7.96 0c-1.19 0-2.15-1.08-2.15-2.4 0-1.33.95-2.4 2.15-2.4 1.2 0 2.16 1.08 2.15 2.4 0 1.32-.95 2.4-2.15 2.4Z"
+          />
+        </svg>
+      </a>
+      <a
+        href="https://www.youtube.com"
+        target="_blank"
+        rel="noopener"
+        aria-label="YouTube"
+      >
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path
+            d="M23.5 6.2a2.95 2.95 0 0 0-2.08-2.08C19.56 3.6 12 3.6 12 3.6s-7.56 0-9.42.52A2.95 2.95 0 0 0 .5 6.2 31.3 31.3 0 0 0 0 12a31.3 31.3 0 0 0 .5 5.8 2.95 2.95 0 0 0 2.08 2.08C4.44 20.4 12 20.4 12 20.4s7.56 0 9.42-.52a2.95 2.95 0 0 0 2.08-2.08A31.3 31.3 0 0 0 24 12a31.3 31.3 0 0 0-.5-5.8ZM9.6 15.62V8.38L16.1 12 9.6 15.62Z"
+          />
+        </svg>
+      </a>
+    </aside>
 
     <main>
       <section class="hero section-reveal">
@@ -38,8 +64,8 @@
           </h1>
 
           <p>
-            Learn modeling, lighting, and animation through practical projects
-            built for future 3D artists.
+            Learn modeling, lighting, animation, and cinematic storytelling
+            through structured projects designed for future 3D professionals.
           </p>
 
           <div class="hero-btn">
@@ -49,42 +75,6 @@
         </div>
       </section>
 
-      <section class="course-access section-reveal">
-        <a
-          href="course.html"
-          class="access-card"
-          id="accessCard"
-          aria-label="Open courses"
-        >
-          <div class="access-copy">
-            <p class="hero-eyebrow">Course Access</p>
-            <h2>Supercharging <span>3D skills.</span></h2>
-            <p>
-              Tap the VisualSkill pass to unlock structured Blender courses and
-              build portfolio-ready projects.
-            </p>
-          </div>
-
-          <div class="access-scene">
-            <div class="access-floor">
-              <span></span>
-              <span></span>
-              <span></span>
-            </div>
-
-            <div class="access-pass access-pass-back">
-              <div class="qr-mark"></div>
-            </div>
-
-            <div class="access-pass access-pass-front">
-              <div class="pass-arrow"></div>
-              <p>VisualSkill Pass</p>
-              <div class="barcode"></div>
-            </div>
-          </div>
-        </a>
-      </section>
-
       <section class="value section-reveal">
         <h2>Why VisualSkill?</h2>
 
@@ -92,43 +82,43 @@
           <article class="value-box">
             <div class="card-image">
               <img
-                src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1200&auto=format&fit=crop"
-                alt="Industry Ready"
+                src="Assets/images/aboutimage1.jpg"
+                alt="3D workstation with industry workflow"
                 loading="lazy"
               />
             </div>
 
             <div class="value-box-content">
               <h3>Industry Ready</h3>
-              <p>Learn real 3D workflows used by professionals.</p>
+              <p>Learn production workflows used in real Blender pipelines.</p>
             </div>
           </article>
           <article class="value-box">
             <div class="card-image">
               <img
-                src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=1200&auto=format&fit=crop"
-                alt="Hands-on Projects"
+                src="https://images.unsplash.com/photo-1484417894907-623942c8ee29?auto=format&fit=crop&w=1400&q=80"
+                alt="Portfolio-focused 3D creation process"
                 loading="lazy"
               />
             </div>
 
             <div class="value-box-content">
               <h3>Hands-on Projects</h3>
-              <p>Build your portfolio with real Blender projects.</p>
+              <p>Build cinematic scenes and portfolio assets from day one.</p>
             </div>
           </article>
           <article class="value-box">
             <div class="card-image">
               <img
-                src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1200&auto=format&fit=crop"
-                alt="Beginner Friendly"
+                src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1400&q=80"
+                alt="Beginner learning setup for 3D training"
                 loading="lazy"
               />
             </div>
 
             <div class="value-box-content">
               <h3>Beginner Friendly</h3>
-              <p>Start from zero and grow step by step.</p>
+              <p>Start from fundamentals and progress with guided milestones.</p>
             </div>
           </article>
         </div>
@@ -141,7 +131,7 @@
           <article class="course-card">
             <div class="card-image">
               <img
-                src="https://images.unsplash.com/photo-1535223289827-42f1e9919769?q=80&w=1200&auto=format&fit=crop"
+                src="https://images.unsplash.com/photo-1535223289827-42f1e9919769?auto=format&fit=crop&w=1400&q=80"
                 alt="Blender Beginner"
                 loading="lazy"
               />
@@ -149,13 +139,13 @@
 
             <div class="course-card-content">
               <h3>Blender Beginner</h3>
-              <p>Start your 3D journey with basic tools and modeling.</p>
+              <p>Start your 3D journey with interface, tools, and modeling.</p>
             </div>
           </article>
           <article class="course-card">
             <div class="card-image">
               <img
-                src="https://images.unsplash.com/photo-1518770660439-4636190af475?q=80&w=1200&auto=format&fit=crop"
+                src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1400&q=80"
                 alt="Hard Surface"
                 loading="lazy"
               />
@@ -163,13 +153,13 @@
 
             <div class="course-card-content">
               <h3>Hard Surface Modeling</h3>
-              <p>Create detailed mechanical and complex objects.</p>
+              <p>Create detailed mechanical and game-ready object designs.</p>
             </div>
           </article>
           <article class="course-card">
             <div class="card-image">
               <img
-                src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?q=80&w=1200&auto=format&fit=crop"
+                src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=1400&q=80"
                 alt="Lighting"
                 loading="lazy"
               />
@@ -177,58 +167,184 @@
 
             <div class="course-card-content">
               <h3>Lighting & Rendering</h3>
-              <p>Produce cinematic and realistic lighting.</p>
+              <p>Create cinematic mood, composition, and polished final output.</p>
             </div>
           </article>
         </div>
       </section>
 
       <section class="showcase section-reveal">
+        <p class="hero-eyebrow">Learning Journey</p>
         <h2>From Basic to Cinematic</h2>
-        <p>See how your skills improve with VisualSkill.</p>
+        <p class="showcase-subtitle">See how your output evolves inside VisualSkill.</p>
+        <p class="showcase-lead">
+          Each level pushes your visual quality forward with focused practice,
+          feedback checkpoints, and production-style delivery standards.
+        </p>
 
-        <div class="showcase-container">
-          <div class="before" aria-label="Basic 3D result"></div>
-          <div class="after" aria-label="Cinematic 3D result"></div>
+        <div class="journey-pillars">
+          <article>
+            <strong>Foundation</strong>
+            <p>Viewport control, topology basics, and clean scene setup.</p>
+          </article>
+          <article>
+            <strong>Craft</strong>
+            <p>Materials, lighting direction, and cinematic composition.</p>
+          </article>
+          <article>
+            <strong>Outcome</strong>
+            <p>Portfolio-ready renders with client-ready presentation quality.</p>
+          </article>
+        </div>
+
+        <div class="showcase-comparison">
+          <article class="progress-card before-card">
+            <div class="progress-image">
+              <img
+                src="Assets/images/aboutimage2.jpg"
+                alt="Early stage render quality"
+                loading="lazy"
+              />
+            </div>
+            <div class="progress-body">
+              <span>Before Training</span>
+              <h3>Basic Practice Render</h3>
+              <ul>
+                <li>Flat lighting and weak composition</li>
+                <li>Minimal material detail</li>
+                <li>No storytelling direction</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="progress-card after-card">
+            <div class="progress-image">
+              <img
+                src="Assets/images/aboutimage1.jpg"
+                alt="Advanced cinematic render quality"
+                loading="lazy"
+              />
+            </div>
+            <div class="progress-body">
+              <span>After Training</span>
+              <h3>Cinematic Portfolio Render</h3>
+              <ul>
+                <li>Intentional lighting hierarchy</li>
+                <li>Advanced material and texture control</li>
+                <li>Studio-ready scene presentation</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+
+        <div class="journey-milestones">
+          <article>
+            <strong>01</strong>
+            <p>Fundamental modeling and clean topology</p>
+          </article>
+          <article>
+            <strong>02</strong>
+            <p>Lighting, texturing, and render consistency</p>
+          </article>
+          <article>
+            <strong>03</strong>
+            <p>Cinematic project with professional breakdown</p>
+          </article>
+        </div>
+
+        <div class="showcase-cta">
+          <a href="course.html" class="btn-primary">Start the Journey</a>
         </div>
       </section>
 
-      <section class="career section-reveal">
-        <h2>Start Your 3D Career</h2>
-        <p>Become a 3D artist, environment designer, or visual creator.</p>
-        <a href="career.html" class="btn-primary">Explore Career</a>
+      <section class="career section-reveal career-spotlight">
+        <div class="career-spotlight-copy">
+          <p class="hero-eyebrow">Career Track</p>
+          <h2>Career Outcomes from Blender Mastery</h2>
+          <p>
+            VisualSkill prepares you for creative roles across game, product, and
+            digital media pipelines with practical skills employers look for.
+          </p>
+
+          <div class="career-stats">
+            <article>
+              <strong>8+</strong>
+              <span>Hiring roles on VisualSkill Career page</span>
+            </article>
+            <article>
+              <strong>10</strong>
+              <span>Course categories aligned with job skills</span>
+            </article>
+            <article>
+              <strong>Weekly</strong>
+              <span>Portfolio review checkpoints</span>
+            </article>
+          </div>
+
+          <div class="career-outcomes-grid">
+            <article>
+              <h3>3D Artist</h3>
+              <p>Model, texture, and render assets for studios and agencies.</p>
+            </article>
+            <article>
+              <h3>Environment Artist</h3>
+              <p>Build immersive worlds with storytelling and lighting depth.</p>
+            </article>
+            <article>
+              <h3>Motion Designer</h3>
+              <p>Create animated visuals for campaigns and branded content.</p>
+            </article>
+          </div>
+
+          <div class="hero-btn">
+            <a href="career.html" class="btn-primary">Explore Career</a>
+            <a href="register.html" class="btn-secondary">Build Your Portfolio</a>
+          </div>
+        </div>
+
+        <div class="career-spotlight-visual">
+          <img
+            src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1400&q=80"
+            alt="3D artist working on cinematic scene production"
+            loading="lazy"
+          />
+          <div class="career-visual-badge">
+            <p>"My first paid Blender project came after portfolio mentoring."</p>
+            <span>VisualSkill Alumni - Junior 3D Artist</span>
+          </div>
+        </div>
       </section>
 
       <section class="customer-say section-reveal">
         <div class="customer-heading">
           <div>
-            <h2>What our <span>customers</span> say</h2>
+            <h2>What our <span>learners</span> say</h2>
             <p>
-              We are trusted by learners who use VisualSkill to build
-              portfolio-ready 3D projects.
+              VisualSkill helps creators move from basic practice into
+              portfolio-ready production work.
             </p>
           </div>
 
           <div class="rating-pill">
-            <strong>★★★★★</strong>
-            <span>4.9/5 from students</span>
+            <strong>&#9733;&#9733;&#9733;&#9733;&#9733;</strong>
+            <span>4.9/5 learner satisfaction</span>
           </div>
         </div>
 
         <div class="customer-layout">
           <article class="featured-review">
-            <div class="stars">★★★★★</div>
+            <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
             <p>
-              "VisualSkill helped me understand Blender faster. The lessons are
-              clear, the projects are practical, and now I finally have work I
-              can put in my portfolio."
+              "The guided projects made my Blender workflow more professional.
+              Now I have renders and breakdowns I can confidently show to
+              clients and recruiters."
             </p>
 
             <div class="review-user">
               <span>A</span>
               <div>
                 <strong>Andi Pratama</strong>
-                <small>Blender Beginner</small>
+                <small>Junior 3D Artist</small>
               </div>
             </div>
           </article>
@@ -236,38 +352,38 @@
           <div class="review-stream">
             <div class="review-track-vertical">
               <article class="mini-review">
-                <div class="stars">★★★★★</div>
-                <p>"The projects are very useful for my portfolio."</p>
+                <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <p>"The rendering module improved my portfolio quality fast."</p>
                 <strong>Sinta</strong>
               </article>
 
               <article class="mini-review">
-                <div class="stars">★★★★★</div>
-                <p>"Easy to follow even for complete beginners."</p>
+                <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <p>"Clear learning path and strong mentor feedback sessions."</p>
                 <strong>Budi</strong>
               </article>
 
               <article class="mini-review">
-                <div class="stars">★★★★★</div>
-                <p>"The rendering module made my work look much better."</p>
+                <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <p>"I finished with projects that actually look production-ready."</p>
                 <strong>Raka</strong>
               </article>
 
               <article class="mini-review">
-                <div class="stars">★★★★★</div>
-                <p>"Clear structure and professional-looking results."</p>
+                <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <p>"The course pacing worked well even while working full-time."</p>
                 <strong>Naya</strong>
               </article>
 
               <article class="mini-review">
-                <div class="stars">★★★★★</div>
-                <p>"The projects are very useful for my portfolio."</p>
+                <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <p>"The rendering module improved my portfolio quality fast."</p>
                 <strong>Sinta</strong>
               </article>
 
               <article class="mini-review">
-                <div class="stars">★★★★★</div>
-                <p>"Easy to follow even for complete beginners."</p>
+                <div class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+                <p>"Clear learning path and strong mentor feedback sessions."</p>
                 <strong>Budi</strong>
               </article>
             </div>
@@ -278,63 +394,65 @@
       <section class="home-faq section-reveal">
         <div class="faq-heading">
           <h2>Frequently asked <span>questions</span></h2>
-          <p>These are the most commonly asked questions.</p>
+          <p>Get quick answers before you start your Blender learning journey.</p>
         </div>
 
-        <div class="faq-tabs">
-          <span>General</span>
-          <span class="is-active">Technical</span>
-          <span>Learning</span>
+        <div class="faq-tabs" role="tablist" aria-label="FAQ categories">
+          <button type="button" class="is-active" data-faq-filter="all">All</button>
+          <button type="button" data-faq-filter="general">General</button>
+          <button type="button" data-faq-filter="technical">Technical</button>
+          <button type="button" data-faq-filter="learning">Learning</button>
         </div>
 
-        <div class="faq-list">
-          <details>
-            <summary>Do I need Blender experience?</summary>
+        <div class="faq-list" id="faqList">
+          <details data-faq-topic="general" open>
+            <summary>Do I need Blender experience before joining?</summary>
             <p>
-              No. VisualSkill starts from beginner-friendly lessons and
-              gradually moves into advanced projects.
+              No. VisualSkill starts from beginner fundamentals and gradually
+              moves into advanced production techniques.
             </p>
           </details>
 
-          <details>
-            <summary>Will I build portfolio projects?</summary>
+          <details data-faq-topic="learning">
+            <summary>Will I build projects for my portfolio?</summary>
             <p>
-              Yes. Every course is project-based so you can create real visual
-              work for your portfolio.
+              Yes. Every module is project-based so your output can be used as
+              proof of skill for job applications.
             </p>
           </details>
 
-          <details>
-            <summary>Can I learn rendering and animation?</summary>
+          <details data-faq-topic="technical">
+            <summary>Can I focus on rendering and cinematic lighting?</summary>
             <p>
-              Yes. The learning path includes modeling, materials, lighting,
-              rendering, and animation basics.
+              Yes. We provide dedicated tracks for lighting, rendering,
+              composition, and cinematic scene production.
+            </p>
+          </details>
+
+          <details data-faq-topic="learning">
+            <summary>How long does it take to finish one track?</summary>
+            <p>
+              Most tracks take 4 to 8 weeks depending on your weekly learning
+              schedule and project depth.
+            </p>
+          </details>
+
+          <details data-faq-topic="general">
+            <summary>Do I get guidance for career preparation?</summary>
+            <p>
+              Yes. You get portfolio direction, project presentation tips, and
+              hiring-focused feedback sessions.
             </p>
           </details>
         </div>
       </section>
 
-      <section class="community-cta section-reveal">
-        <div class="community-badge">V</div>
-        <p class="hero-eyebrow">Join the community</p>
-        <h2>Become part of the <span>VisualSkill community</span></h2>
-        <p>
-          Get learning updates, project previews, and creative Blender
-          resources.
-        </p>
-
-        <div class="community-tags">
-          <span>Blender</span>
-          <span>3D Projects</span>
-          <span>Portfolio</span>
+      <section class="home-enroll section-reveal">
+        <h2>Start building your Blender portfolio today.</h2>
+        <div class="hero-btn">
+          <a href="register.html" class="btn-primary">Create Account</a>
+          <a href="https://discord.gg/H4Hcwb9HX" target="_blank" rel="noopener" class="btn-secondary">Join Discord</a>
         </div>
-
-        <a href="register.html" class="btn-primary">Join VisualSkill</a>
-      </section>
-
-      <section class="cta section-reveal">
-        <h2>Ready to Level Up Your Skills?</h2>
-        <a href="register.html" class="btn-primary">Join Now</a>
       </section>
     </main>
 
@@ -352,8 +470,30 @@
           </p>
 
           <div class="footer-social">
-            <a href="#" aria-label="Discord">D</a>
-            <a href="#" aria-label="YouTube">Y</a>
+            <a
+              href="https://discord.gg/H4Hcwb9HX"
+              target="_blank"
+              rel="noopener"
+              aria-label="Discord"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M20.32 4.37a19.8 19.8 0 0 0-4.89-1.53.07.07 0 0 0-.08.04c-.21.38-.45.88-.62 1.27a18.27 18.27 0 0 0-5.43 0c-.17-.4-.42-.9-.63-1.27a.08.08 0 0 0-.08-.04 19.74 19.74 0 0 0-4.9 1.53.07.07 0 0 0-.03.03C.53 9.06-.32 13.58.1 18.04a.08.08 0 0 0 .03.06 19.9 19.9 0 0 0 6 3.03.08.08 0 0 0 .09-.03c.46-.62.87-1.27 1.23-1.96a.08.08 0 0 0-.05-.11 12.96 12.96 0 0 1-1.87-.9.08.08 0 0 1-.01-.13c.13-.1.26-.2.38-.3a.08.08 0 0 1 .08-.01c3.93 1.8 8.18 1.8 12.07 0a.08.08 0 0 1 .09.01c.12.1.25.2.38.3a.08.08 0 0 1-.01.13c-.6.35-1.23.65-1.87.9a.08.08 0 0 0-.05.11c.36.69.77 1.34 1.23 1.96a.08.08 0 0 0 .09.03 19.87 19.87 0 0 0 6.01-3.03.08.08 0 0 0 .03-.06c.5-5.16-.84-9.64-3.55-13.62a.06.06 0 0 0-.03-.03ZM8.02 15.33c-1.18 0-2.15-1.08-2.15-2.4 0-1.33.95-2.4 2.15-2.4 1.2 0 2.16 1.08 2.15 2.4 0 1.32-.96 2.4-2.15 2.4Zm7.96 0c-1.19 0-2.15-1.08-2.15-2.4 0-1.33.95-2.4 2.15-2.4 1.2 0 2.16 1.08 2.15 2.4 0 1.32-.95 2.4-2.15 2.4Z"
+                />
+              </svg>
+            </a>
+            <a
+              href="https://www.youtube.com"
+              target="_blank"
+              rel="noopener"
+              aria-label="YouTube"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M23.5 6.2a2.95 2.95 0 0 0-2.08-2.08C19.56 3.6 12 3.6 12 3.6s-7.56 0-9.42.52A2.95 2.95 0 0 0 .5 6.2 31.3 31.3 0 0 0 0 12a31.3 31.3 0 0 0 .5 5.8 2.95 2.95 0 0 0 2.08 2.08C4.44 20.4 12 20.4 12 20.4s7.56 0 9.42-.52a2.95 2.95 0 0 0 2.08-2.08A31.3 31.3 0 0 0 24 12a31.3 31.3 0 0 0-.5-5.8ZM9.6 15.62V8.38L16.1 12 9.6 15.62Z"
+                />
+              </svg>
+            </a>
           </div>
         </div>
 
@@ -367,9 +507,7 @@
 
         <div class="footer-column">
           <h3>Learning</h3>
-          <a href="course-detail.html?course=blender-beginner"
-            >Blender Beginner</a
-          >
+          <a href="course-detail.html?course=blender-beginner">Blender Beginner</a>
           <a href="course-detail.html?course=hard-surface">Hard Surface</a>
           <a href="course-detail.html?course=lighting-rendering">Lighting</a>
           <a href="course-detail.html?course=environment-design">Environment</a>
@@ -377,12 +515,12 @@
 
         <div class="footer-discord">
           <h3>Community</h3>
-          <a href="#" class="footer-discord-btn">Join Discord</a>
+          <a href="https://discord.gg/H4Hcwb9HX" target="_blank" rel="noopener" class="footer-discord-btn">Join Discord</a>
         </div>
       </div>
 
       <div class="footer-bottom">
-        <p>© 2026 VisualSkill. All rights reserved.</p>
+        <p>&copy; 2026 VisualSkill. All rights reserved.</p>
       </div>
     </footer>
   </body>

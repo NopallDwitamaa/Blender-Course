@@ -5,13 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Courses - VisualSkill</title>
     <link rel="stylesheet" href="css/style.css" />
-    <script src="js/validation.js" defer></script>
+    <script src="js/main.js" defer></script>
   </head>
 
   <body>
     <div class="page-transition" aria-hidden="true"></div>
     <header>
-      <nav class="navbar" id="navbar">
+      <nav class="navbar" id="navbar" aria-label="Main navigation">
         <a href="index.html" class="logo" id="logoBtn">VisualSkill</a>
 
         <ul class="nav-links" id="navLinks">
@@ -23,8 +23,35 @@
         </ul>
       </nav>
 
-      <a href="#" class="logo-float" id="logoFloat">VisualSkill</a>
+      <a href="index.html" class="logo-float" id="logoFloat">VisualSkill</a>
     </header>
+
+    <aside class="social-rail" aria-label="VisualSkill social links">
+      <a
+        href="https://discord.gg/H4Hcwb9HX"
+        target="_blank"
+        rel="noopener"
+        aria-label="Join Discord"
+      >
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path
+            d="M20.32 4.37a19.8 19.8 0 0 0-4.89-1.53.07.07 0 0 0-.08.04c-.21.38-.45.88-.62 1.27a18.27 18.27 0 0 0-5.43 0c-.17-.4-.42-.9-.63-1.27a.08.08 0 0 0-.08-.04 19.74 19.74 0 0 0-4.9 1.53.07.07 0 0 0-.03.03C.53 9.06-.32 13.58.1 18.04a.08.08 0 0 0 .03.06 19.9 19.9 0 0 0 6 3.03.08.08 0 0 0 .09-.03c.46-.62.87-1.27 1.23-1.96a.08.08 0 0 0-.05-.11 12.96 12.96 0 0 1-1.87-.9.08.08 0 0 1-.01-.13c.13-.1.26-.2.38-.3a.08.08 0 0 1 .08-.01c3.93 1.8 8.18 1.8 12.07 0a.08.08 0 0 1 .09.01c.12.1.25.2.38.3a.08.08 0 0 1-.01.13c-.6.35-1.23.65-1.87.9a.08.08 0 0 0-.05.11c.36.69.77 1.34 1.23 1.96a.08.08 0 0 0 .09.03 19.87 19.87 0 0 0 6.01-3.03.08.08 0 0 0 .03-.06c.5-5.16-.84-9.64-3.55-13.62a.06.06 0 0 0-.03-.03ZM8.02 15.33c-1.18 0-2.15-1.08-2.15-2.4 0-1.33.95-2.4 2.15-2.4 1.2 0 2.16 1.08 2.15 2.4 0 1.32-.96 2.4-2.15 2.4Zm7.96 0c-1.19 0-2.15-1.08-2.15-2.4 0-1.33.95-2.4 2.15-2.4 1.2 0 2.16 1.08 2.15 2.4 0 1.32-.95 2.4-2.15 2.4Z"
+          />
+        </svg>
+      </a>
+      <a
+        href="https://www.youtube.com"
+        target="_blank"
+        rel="noopener"
+        aria-label="YouTube"
+      >
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path
+            d="M23.5 6.2a2.95 2.95 0 0 0-2.08-2.08C19.56 3.6 12 3.6 12 3.6s-7.56 0-9.42.52A2.95 2.95 0 0 0 .5 6.2 31.3 31.3 0 0 0 0 12a31.3 31.3 0 0 0 .5 5.8 2.95 2.95 0 0 0 2.08 2.08C4.44 20.4 12 20.4 12 20.4s7.56 0 9.42-.52a2.95 2.95 0 0 0 2.08-2.08A31.3 31.3 0 0 0 24 12a31.3 31.3 0 0 0-.5-5.8ZM9.6 15.62V8.38L16.1 12 9.6 15.62Z"
+          />
+        </svg>
+      </a>
+    </aside>
 
     <main>
       <section class="page-hero course-hero section-reveal">
@@ -32,8 +59,8 @@
           <p class="hero-eyebrow">Courses</p>
           <h1>Build your <span>Blender skill path.</span></h1>
           <p>
-            Explore structured lessons for modeling, rendering, animation,
-            materials, and environment design.
+            Explore 10 focused categories from beginner modeling to cinematic
+            production and product visualization.
           </p>
         </div>
       </section>
@@ -42,175 +69,297 @@
         <div class="course-market-header">
           <div>
             <p class="hero-eyebrow">VisualSkill Library</p>
-            <h2>Available Courses</h2>
+            <h2>Course Categories</h2>
             <p>
-              Choose a course, preview the portfolio result, and open the detail
-              page to see what you will learn.
+              Filter by track, search by topic, and choose the course path that
+              matches your target role.
             </p>
           </div>
 
           <div class="course-search">
+            <label class="sr-only" for="courseSearch">Search courses</label>
             <input
               type="text"
               id="courseSearch"
               placeholder="Search courses..."
+              autocomplete="off"
             />
           </div>
         </div>
 
         <div class="course-layout">
-          <aside class="course-sidebar">
-            <a href="index.html">Home</a>
-            <a href="course.html" class="is-active">Courses</a>
-            <a href="career.html">Career Paths</a>
-            <a href="about.html">About VisualSkill</a>
-            <a href="register.html">Register</a>
+          <aside class="course-sidebar" aria-label="Course filters">
+            <button type="button" class="course-filter is-active" data-course-filter="all">
+              All Categories
+            </button>
+            <button type="button" class="course-filter" data-course-filter="beginner">Beginner</button>
+            <button type="button" class="course-filter" data-course-filter="hard-surface">Hard Surface</button>
+            <button type="button" class="course-filter" data-course-filter="environment">Environment</button>
+            <button type="button" class="course-filter" data-course-filter="animation">Animation</button>
+            <button type="button" class="course-filter" data-course-filter="lighting">Lighting</button>
+            <button type="button" class="course-filter" data-course-filter="rendering">Rendering</button>
+            <button type="button" class="course-filter" data-course-filter="material-texture">Material & Texture</button>
+            <button type="button" class="course-filter" data-course-filter="cinematic">Cinematic</button>
+            <button type="button" class="course-filter" data-course-filter="game-asset">Game Asset</button>
+            <button type="button" class="course-filter" data-course-filter="product-visualization">Product Visualization</button>
           </aside>
 
-          <div class="course-grid" id="courseGrid">
-            <a
-              class="course-product-card"
-              href="course-detail.html?course=blender-beginner"
-              data-title="blender beginner"
-            >
-              <div class="course-product-image">
-                <img
-                  src="Assets/images/aboutimage1.jpg"
-                  alt="Blender Beginner portfolio preview"
-                />
-              </div>
-              <div class="course-product-body">
-                <h3>Blender Beginner</h3>
-                <p>
-                  Learn interface, navigation, basic modeling, and simple object
-                  creation.
-                </p>
-                <div class="course-product-meta">
-                  <span>Beginner</span>
-                  <strong>6 Modules</strong>
+          <div class="course-results">
+            <div class="course-grid" id="courseGrid">
+              <a
+                class="course-product-card"
+                href="course-detail.html?course=blender-beginner"
+                data-title="blender beginner"
+                data-category="beginner"
+              >
+                <div class="course-product-image">
+                  <img
+                    src="https://images.unsplash.com/photo-1535223289827-42f1e9919769?auto=format&fit=crop&w=1400&q=80"
+                    alt="Blender Beginner portfolio preview"
+                  />
                 </div>
-              </div>
-            </a>
+                <div class="course-product-body">
+                  <h3>Blender Beginner</h3>
+                  <p>
+                    Learn interface, navigation, core tools, and clean modeling
+                    workflow for first-time 3D creators.
+                  </p>
+                  <div class="course-product-meta">
+                    <span>Beginner</span>
+                    <strong>6 Modules</strong>
+                  </div>
+                </div>
+              </a>
 
-            <a
-              class="course-product-card"
-              href="course-detail.html?course=hard-surface"
-              data-title="hard surface modeling"
-            >
-              <div class="course-product-image">
-                <img
-                  src="Assets/images/aboutimage2.jpg"
-                  alt="Hard Surface Modeling portfolio preview"
-                />
-              </div>
-              <div class="course-product-body">
-                <h3>Hard Surface Modeling</h3>
-                <p>
-                  Create mechanical objects, sci-fi assets, clean topology, and
-                  detailed forms.
-                </p>
-                <div class="course-product-meta">
-                  <span>Intermediate</span>
-                  <strong>8 Modules</strong>
+              <a
+                class="course-product-card"
+                href="course-detail.html?course=hard-surface"
+                data-title="hard surface modeling"
+                data-category="hard-surface"
+              >
+                <div class="course-product-image">
+                  <img
+                    src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1400&q=80"
+                    alt="Hard Surface Modeling portfolio preview"
+                  />
                 </div>
-              </div>
-            </a>
+                <div class="course-product-body">
+                  <h3>Hard Surface Modeling</h3>
+                  <p>
+                    Build mechanical assets, sci-fi props, and game-ready
+                    topology with clean detailing workflows.
+                  </p>
+                  <div class="course-product-meta">
+                    <span>Intermediate</span>
+                    <strong>8 Modules</strong>
+                  </div>
+                </div>
+              </a>
 
-            <a
-              class="course-product-card"
-              href="course-detail.html?course=lighting-rendering"
-              data-title="lighting rendering"
-            >
-              <div class="course-product-image">
-                <img
-                  src="Assets/images/heroo.png"
-                  alt="Lighting and rendering portfolio preview"
-                />
-              </div>
-              <div class="course-product-body">
-                <h3>Lighting & Rendering</h3>
-                <p>
-                  Build cinematic lighting, camera composition, and realistic
-                  final renders.
-                </p>
-                <div class="course-product-meta">
-                  <span>Intermediate</span>
-                  <strong>7 Modules</strong>
+              <a
+                class="course-product-card"
+                href="course-detail.html?course=environment-design"
+                data-title="environment design"
+                data-category="environment"
+              >
+                <div class="course-product-image">
+                  <img
+                    src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?auto=format&fit=crop&w=1400&q=80"
+                    alt="Environment design portfolio preview"
+                  />
                 </div>
-              </div>
-            </a>
+                <div class="course-product-body">
+                  <h3>Environment Design</h3>
+                  <p>
+                    Create immersive worlds using composition, scale, and
+                    storytelling layers for cinematic output.
+                  </p>
+                  <div class="course-product-meta">
+                    <span>Advanced</span>
+                    <strong>9 Modules</strong>
+                  </div>
+                </div>
+              </a>
 
-            <a
-              class="course-product-card"
-              href="course-detail.html?course=environment-design"
-              data-title="environment design"
-            >
-              <div class="course-product-image">
-                <img
-                  src="Assets/images/aboutimage1.jpg"
-                  alt="Environment design portfolio preview"
-                />
-              </div>
-              <div class="course-product-body">
-                <h3>Environment Design</h3>
-                <p>
-                  Design immersive worlds, scenes, landscapes, and 3D
-                  environment layouts.
-                </p>
-                <div class="course-product-meta">
-                  <span>Advanced</span>
-                  <strong>9 Modules</strong>
+              <a
+                class="course-product-card"
+                href="course-detail.html?course=animation-basics"
+                data-title="animation basics"
+                data-category="animation"
+              >
+                <div class="course-product-image">
+                  <img
+                    src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=1400&q=80"
+                    alt="Animation basics portfolio preview"
+                  />
                 </div>
-              </div>
-            </a>
+                <div class="course-product-body">
+                  <h3>Animation Basics</h3>
+                  <p>
+                    Learn keyframes, timing, camera movement, and animation
+                    polish for scene presentation.
+                  </p>
+                  <div class="course-product-meta">
+                    <span>Beginner</span>
+                    <strong>6 Modules</strong>
+                  </div>
+                </div>
+              </a>
 
-            <a
-              class="course-product-card"
-              href="course-detail.html?course=animation-basics"
-              data-title="animation basics"
-            >
-              <div class="course-product-image">
-                <img
-                  src="Assets/images/aboutimage2.jpg"
-                  alt="Animation basics portfolio preview"
-                />
-              </div>
-              <div class="course-product-body">
-                <h3>Animation Basics</h3>
-                <p>
-                  Create smooth object animation, camera movement, timing, and
-                  keyframes.
-                </p>
-                <div class="course-product-meta">
-                  <span>Beginner</span>
-                  <strong>6 Modules</strong>
+              <a
+                class="course-product-card"
+                href="course-detail.html?course=lighting-rendering"
+                data-title="lighting and rendering"
+                data-category="lighting rendering"
+              >
+                <div class="course-product-image">
+                  <img
+                    src="https://images.unsplash.com/photo-1484417894907-623942c8ee29?auto=format&fit=crop&w=1400&q=80"
+                    alt="Lighting and rendering portfolio preview"
+                  />
                 </div>
-              </div>
-            </a>
+                <div class="course-product-body">
+                  <h3>Lighting & Rendering</h3>
+                  <p>
+                    Build dramatic lighting setups, camera framing, and
+                    high-quality final render pipelines.
+                  </p>
+                  <div class="course-product-meta">
+                    <span>Intermediate</span>
+                    <strong>7 Modules</strong>
+                  </div>
+                </div>
+              </a>
 
-            <a
-              class="course-product-card"
-              href="course-detail.html?course=material-texture"
-              data-title="material texture"
-            >
-              <div class="course-product-image">
-                <img
-                  src="Assets/images/heroo.png"
-                  alt="Material and texture portfolio preview"
-                />
-              </div>
-              <div class="course-product-body">
-                <h3>Material & Texture</h3>
-                <p>
-                  Apply realistic surfaces, procedural materials, texture maps,
-                  and shaders.
-                </p>
-                <div class="course-product-meta">
-                  <span>Intermediate</span>
-                  <strong>7 Modules</strong>
+              <a
+                class="course-product-card"
+                href="course-detail.html?course=material-texture"
+                data-title="material and texture"
+                data-category="material-texture"
+              >
+                <div class="course-product-image">
+                  <img
+                    src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=1400&q=80"
+                    alt="Material and texture portfolio preview"
+                  />
                 </div>
-              </div>
-            </a>
+                <div class="course-product-body">
+                  <h3>Material & Texture</h3>
+                  <p>
+                    Master realistic materials, shader nodes, and texture
+                    mapping for polished project surfaces.
+                  </p>
+                  <div class="course-product-meta">
+                    <span>Intermediate</span>
+                    <strong>7 Modules</strong>
+                  </div>
+                </div>
+              </a>
+
+              <a
+                class="course-product-card"
+                href="course-detail.html?course=cinematic-production"
+                data-title="cinematic production"
+                data-category="cinematic"
+              >
+                <div class="course-product-image">
+                  <img
+                    src="Assets/images/aboutimage2.jpg"
+                    alt="Cinematic production portfolio preview"
+                  />
+                </div>
+                <div class="course-product-body">
+                  <h3>Cinematic Production</h3>
+                  <p>
+                    Develop storytelling scenes with mood, pacing, shot design,
+                    and cinematic post-production direction.
+                  </p>
+                  <div class="course-product-meta">
+                    <span>Advanced</span>
+                    <strong>8 Modules</strong>
+                  </div>
+                </div>
+              </a>
+
+              <a
+                class="course-product-card"
+                href="course-detail.html?course=game-asset-pipeline"
+                data-title="game asset pipeline"
+                data-category="game-asset hard-surface"
+              >
+                <div class="course-product-image">
+                  <img
+                    src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1400&q=80"
+                    alt="Game asset pipeline portfolio preview"
+                  />
+                </div>
+                <div class="course-product-body">
+                  <h3>Game Asset Pipeline</h3>
+                  <p>
+                    Produce optimized assets, UV workflow, and export-ready
+                    models for real-time engines.
+                  </p>
+                  <div class="course-product-meta">
+                    <span>Intermediate</span>
+                    <strong>8 Modules</strong>
+                  </div>
+                </div>
+              </a>
+
+              <a
+                class="course-product-card"
+                href="course-detail.html?course=product-visualization"
+                data-title="product visualization"
+                data-category="product-visualization rendering lighting"
+              >
+                <div class="course-product-image">
+                  <img
+                    src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=1400&q=80"
+                    alt="Product visualization portfolio preview"
+                  />
+                </div>
+                <div class="course-product-body">
+                  <h3>Product Visualization</h3>
+                  <p>
+                    Create studio-style product renders with detail-focused
+                    materials, reflections, and marketing-ready visuals.
+                  </p>
+                  <div class="course-product-meta">
+                    <span>Intermediate</span>
+                    <strong>7 Modules</strong>
+                  </div>
+                </div>
+              </a>
+
+              <a
+                class="course-product-card"
+                href="register.html"
+                data-title="cinematic environment lighting"
+                data-category="cinematic environment lighting"
+              >
+                <div class="course-product-image">
+                  <img
+                    src="Assets/images/aboutimage1.jpg"
+                    alt="Cinematic environment lab portfolio preview"
+                  />
+                </div>
+                <div class="course-product-body">
+                  <h3>Cinematic Environment Lab</h3>
+                  <p>
+                    Combined track for environment, lighting, and cinematic
+                    mood-building with mentor critiques.
+                  </p>
+                  <div class="course-product-meta">
+                    <span>Advanced</span>
+                    <strong>10 Modules</strong>
+                  </div>
+                </div>
+              </a>
+            </div>
+
+            <p class="course-empty" id="courseEmpty" hidden>
+              No courses found. Try another keyword or category.
+            </p>
           </div>
         </div>
       </section>
@@ -230,8 +379,30 @@
           </p>
 
           <div class="footer-social">
-            <a href="#" aria-label="Discord">D</a>
-            <a href="#" aria-label="YouTube">Y</a>
+            <a
+              href="https://discord.gg/H4Hcwb9HX"
+              target="_blank"
+              rel="noopener"
+              aria-label="Discord"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M20.32 4.37a19.8 19.8 0 0 0-4.89-1.53.07.07 0 0 0-.08.04c-.21.38-.45.88-.62 1.27a18.27 18.27 0 0 0-5.43 0c-.17-.4-.42-.9-.63-1.27a.08.08 0 0 0-.08-.04 19.74 19.74 0 0 0-4.9 1.53.07.07 0 0 0-.03.03C.53 9.06-.32 13.58.1 18.04a.08.08 0 0 0 .03.06 19.9 19.9 0 0 0 6 3.03.08.08 0 0 0 .09-.03c.46-.62.87-1.27 1.23-1.96a.08.08 0 0 0-.05-.11 12.96 12.96 0 0 1-1.87-.9.08.08 0 0 1-.01-.13c.13-.1.26-.2.38-.3a.08.08 0 0 1 .08-.01c3.93 1.8 8.18 1.8 12.07 0a.08.08 0 0 1 .09.01c.12.1.25.2.38.3a.08.08 0 0 1-.01.13c-.6.35-1.23.65-1.87.9a.08.08 0 0 0-.05.11c.36.69.77 1.34 1.23 1.96a.08.08 0 0 0 .09.03 19.87 19.87 0 0 0 6.01-3.03.08.08 0 0 0 .03-.06c.5-5.16-.84-9.64-3.55-13.62a.06.06 0 0 0-.03-.03ZM8.02 15.33c-1.18 0-2.15-1.08-2.15-2.4 0-1.33.95-2.4 2.15-2.4 1.2 0 2.16 1.08 2.15 2.4 0 1.32-.96 2.4-2.15 2.4Zm7.96 0c-1.19 0-2.15-1.08-2.15-2.4 0-1.33.95-2.4 2.15-2.4 1.2 0 2.16 1.08 2.15 2.4 0 1.32-.95 2.4-2.15 2.4Z"
+                />
+              </svg>
+            </a>
+            <a
+              href="https://www.youtube.com"
+              target="_blank"
+              rel="noopener"
+              aria-label="YouTube"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M23.5 6.2a2.95 2.95 0 0 0-2.08-2.08C19.56 3.6 12 3.6 12 3.6s-7.56 0-9.42.52A2.95 2.95 0 0 0 .5 6.2 31.3 31.3 0 0 0 0 12a31.3 31.3 0 0 0 .5 5.8 2.95 2.95 0 0 0 2.08 2.08C4.44 20.4 12 20.4 12 20.4s7.56 0 9.42-.52a2.95 2.95 0 0 0 2.08-2.08A31.3 31.3 0 0 0 24 12a31.3 31.3 0 0 0-.5-5.8ZM9.6 15.62V8.38L16.1 12 9.6 15.62Z"
+                />
+              </svg>
+            </a>
           </div>
         </div>
 
@@ -245,9 +416,7 @@
 
         <div class="footer-column">
           <h3>Learning</h3>
-          <a href="course-detail.html?course=blender-beginner"
-            >Blender Beginner</a
-          >
+          <a href="course-detail.html?course=blender-beginner">Blender Beginner</a>
           <a href="course-detail.html?course=hard-surface">Hard Surface</a>
           <a href="course-detail.html?course=lighting-rendering">Lighting</a>
           <a href="course-detail.html?course=environment-design">Environment</a>
@@ -255,30 +424,13 @@
 
         <div class="footer-discord">
           <h3>Community</h3>
-          <a href="#" class="footer-discord-btn">Join Discord</a>
+          <a href="https://discord.gg/H4Hcwb9HX" target="_blank" rel="noopener" class="footer-discord-btn">Join Discord</a>
         </div>
       </div>
 
       <div class="footer-bottom">
-        <p>© 2026 VisualSkill. All rights reserved.</p>
+        <p>&copy; 2026 VisualSkill. All rights reserved.</p>
       </div>
     </footer>
-
-    <script>
-      const courseSearch = document.getElementById("courseSearch");
-      const courseCards = document.querySelectorAll(".course-product-card");
-
-      if (courseSearch) {
-        courseSearch.addEventListener("input", () => {
-          const keyword = courseSearch.value.toLowerCase().trim();
-
-          courseCards.forEach((card) => {
-            const title = card.dataset.title;
-            const isMatch = title.includes(keyword);
-            card.style.display = isMatch ? "block" : "none";
-          });
-        });
-      }
-    </script>
   </body>
 </html>

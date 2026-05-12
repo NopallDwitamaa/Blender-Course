@@ -1,0 +1,627 @@
+# VisualSkill — Product Requirement Document (PRD)
+
+## 1. Project Overview
+
+### Project Name
+
+VisualSkill
+
+### Project Type
+
+Educational Website (HTML, CSS, JavaScript)
+
+### Theme
+
+3D Blender Learning Platform
+
+### Design Inspiration
+
+* Zoox
+* Tebex Store Layout
+* EaseHealth
+
+### Objective
+
+VisualSkill is designed as a modern educational platform focused on Blender 3D learning. The website aims to provide users with accessible courses, career opportunities, and a professional visual experience.
+
+---
+
+# 2. Project Scope
+
+The project consists of:
+
+1. Figma Prototype
+2. Responsive Website Development
+
+The website must contain:
+
+* Home Page
+* Course Page
+* Career Page
+* About Page
+* Register Page
+
+---
+
+# 3. HTML Structure PRD
+
+## 3.1 Website Architecture
+
+The website is developed using a multi-page HTML structure. Each page is connected through a shared navigation system and uses a consistent visual layout.
+
+### Website Pages
+
+| Page     | File Name     | Purpose                                |
+| -------- | ------------- | -------------------------------------- |
+| Home     | index.html    | Landing page and platform introduction |
+| Course   | course.html   | Display Blender learning courses       |
+| Career   | career.html   | Career opportunities and FAQ           |
+| About    | about.html    | Company information and mission        |
+| Register | register.html | User registration and validation       |
+
+---
+
+## 3.2 Shared Layout System
+
+Every page must contain:
+
+### Header
+
+Contains:
+
+* Floating navbar
+* Brand logo
+* Navigation links
+* Register CTA button
+
+### Navigation
+
+Navigation includes:
+
+* Home
+* Course
+* Career
+* About
+* Register
+
+### Main Content
+
+Dynamic content based on each page.
+
+### Footer
+
+Contains:
+
+* Copyright information
+* Branding consistency
+
+---
+
+## 3.3 Home Page Structure
+
+### Hero Section
+
+Purpose:
+
+* First visual impression
+* Present VisualSkill branding
+* Strong Blender 3D positioning
+
+Contains:
+
+* Large typography heading
+* Supporting paragraph
+* CTA buttons
+* Cinematic background image
+
+### Value Section
+
+Purpose:
+
+* Explain platform advantages
+
+Contains:
+
+* Industry Ready
+* Hands-on Projects
+* Beginner Friendly
+
+### Course Section
+
+Purpose:
+
+* Showcase top Blender courses
+
+Contains:
+
+* Course cards
+* Course title
+* Course description
+
+### Showcase Section
+
+Purpose:
+
+* Present transformation from beginner to advanced level
+
+Contains:
+
+* Before/After visual area
+
+### Career CTA Section
+
+Purpose:
+
+* Invite users to explore career opportunities
+
+### Testimonial Section
+
+Purpose:
+
+* Increase trust and credibility
+
+### Final CTA Section
+
+Purpose:
+
+* Encourage registration
+
+---
+
+## 3.4 Course Page Structure
+
+### Hero Section
+
+Contains:
+
+* Course page title
+* Supporting text
+
+### Course Grid
+
+Contains:
+
+* Multiple Blender course cards
+* Course title
+* Short description
+
+### Current Planned Courses
+
+* Blender Beginner
+* Hard Surface Modeling
+* Lighting & Rendering
+* Environment Design
+* Animation Basics
+* Material & Texture
+
+---
+
+## 3.5 Career Page Structure
+
+### Hero Section
+
+Contains:
+
+* Career introduction
+* Motivation statement
+
+### Career Cards
+
+Contains:
+
+* 3D Artist
+* Environment Designer
+* Visual Creator
+
+### FAQ Section
+
+Contains:
+
+* Beginner questions
+* Certification information
+* Portfolio information
+
+---
+
+## 3.6 About Page Structure
+
+### Hero Section
+
+Contains:
+
+* About VisualSkill title
+* Short company explanation
+
+### Vision Section
+
+Contains:
+
+* Platform long-term goal
+
+### Mission Section
+
+Contains:
+
+* Educational mission
+* Industry-ready learning direction
+
+---
+
+## 3.7 Register Page Structure
+
+### Register Layout
+
+Uses centered modern form layout.
+
+### Form Inputs
+
+Contains:
+
+* Username
+* Email
+* Date of Birth
+* Gender
+* Password
+* Confirm Password
+* Agreement Checkbox
+
+### Validation System
+
+Validation handled using JavaScript.
+
+Validation rules:
+
+* Username minimum length
+* Email contains @
+* Password minimum length
+* Confirm password match
+* Agreement required
+
+---
+
+## 3.8 HTML Evaluation
+
+### Strengths
+
+✅ Consistent structure
+✅ Shared navigation system
+✅ Clear section separation
+✅ Modern startup layout
+✅ Good content hierarchy
+✅ Responsive-ready structure
+
+### Weaknesses
+
+⚠️ Limited semantic tags
+⚠️ Missing alt attributes for future images
+⚠️ Some sections still visually minimal
+
+---
+
+#
+
+## 3.1 HTML Requirements
+
+### Mandatory
+
+* Use semantic HTML structure
+* Every page must contain:
+
+  * Header
+  * Navigation
+  * Main Content
+  * Footer
+
+### Current Status
+
+✅ Navbar implemented consistently
+✅ Footer implemented
+✅ Multi-page structure completed
+✅ Proper section separation implemented
+
+### Improvements Recommended
+
+* Add semantic tags:
+
+  * <main>
+  * <section>
+  * <article>
+* Add alt text if using images
+* Add active navigation state
+
+---
+
+# 4. CSS Requirements
+
+## Mandatory Conditions
+
+* External CSS only
+* No inline CSS
+* No internal CSS
+* Responsive layout required
+* Use positioning/flex/grid
+* No table layout
+
+## Current Status
+
+### Strengths
+
+✅ Modern glassmorphism UI
+✅ Consistent dark theme
+✅ Strong typography hierarchy
+✅ Responsive structure started
+✅ Premium visual direction
+✅ Smooth transitions
+✅ Modern navbar animation
+✅ Proper spacing system
+
+### UI Style Achieved
+
+* Zoox-inspired layout
+* Cinematic visual direction
+* Modern startup aesthetic
+* Premium dark interface
+
+### Improvements Recommended
+
+#### Responsive Improvement
+
+Need additional optimization for:
+
+* Mobile navbar spacing
+* Hero text scaling
+* Form spacing on smaller devices
+* Card stacking consistency
+
+#### Suggested Additions
+
+* Hover states for buttons
+* Better section transitions
+* Active navigation indicators
+* Scroll reveal animations
+
+---
+
+# 5. JavaScript Requirements
+
+## Mandatory Conditions
+
+* JavaScript must be used
+* Validation must use JavaScript
+* Regex is NOT allowed
+
+## Current Status
+
+### Strengths
+
+✅ Advanced navbar interaction implemented
+✅ requestAnimationFrame optimization used
+✅ Scroll detection implemented
+✅ Floating logo interaction implemented
+✅ Smooth animation easing implemented
+
+### Validation Requirements
+
+Register page must validate:
+
+| Validation              | Status   |
+| ----------------------- | -------- |
+| Username length         | Required |
+| Email contains @        | Required |
+| Password minimum length | Required |
+| Confirm password match  | Required |
+| Agreement checkbox      | Required |
+
+### Recommended Additional Validation
+
+* Empty field checking
+* Date format checking
+* Gender selection checking
+
+---
+
+# 6. Responsive Requirements
+
+## Mandatory Conditions
+
+Website must work properly on:
+
+* Desktop
+* Tablet
+* Mobile
+
+Must include:
+
+* meta viewport tag
+* media screen rule below 700px
+
+## Current Status
+
+### Completed
+
+✅ Meta viewport implemented
+✅ Media query implemented
+✅ Flexible layout structure used
+
+### Still Needs Testing
+
+* Mobile overflow
+* Navbar compression
+* Form responsiveness
+* Card wrapping consistency
+* Hero text readability
+
+---
+
+# 7. Register Page Requirements
+
+## Mandatory Form Components
+
+| Component      | Status |
+| -------------- | ------ |
+| Text Input     | ✅      |
+| Email Input    | ✅      |
+| Password Input | ✅      |
+| Radio Button   | ✅      |
+| Checkbox       | ✅      |
+
+## Required Inputs
+
+| Input            | Status |
+| ---------------- | ------ |
+| Username         | ✅      |
+| Email            | ✅      |
+| Date of Birth    | ✅      |
+| Gender           | ✅      |
+| Password         | ✅      |
+| Confirm Password | ✅      |
+| Agreement        | ✅      |
+
+## UI Review
+
+### Strengths
+
+✅ Clean centered layout
+✅ Premium form styling
+✅ Good spacing system
+✅ Modern input appearance
+✅ Consistent visual hierarchy
+
+### Improvements Recommended
+
+* Add success feedback
+* Add validation feedback animation
+* Add disabled button state
+* Improve mobile spacing
+
+---
+
+# 8. HCI (Human Computer Interaction) Review
+
+## Positive Points
+
+### Visual Hierarchy
+
+✅ Strong heading emphasis
+✅ Clear CTA buttons
+✅ Consistent spacing
+
+### Usability
+
+✅ Easy navigation
+✅ Clear layout flow
+✅ Readable content structure
+
+### Accessibility
+
+⚠️ Needs improvement:
+
+* Better contrast for muted text
+* Focus states for accessibility
+* Keyboard navigation testing
+
+### User Experience
+
+✅ Smooth interactions
+✅ Modern transitions
+✅ Premium visual presentation
+
+---
+
+# 9. Design Direction Evaluation
+
+## Current Design Quality
+
+### Strong Points
+
+* Modern cinematic direction
+* Premium startup feel
+* Strong visual identity
+* Consistent dark aesthetic
+* Good typography selection
+
+### Weak Points
+
+* Some sections still feel empty
+* Limited visual content/images
+* Some layouts still resemble student projects
+* Need more content depth
+
+---
+
+# 10. Feature Checklist
+
+| Feature                   | Status      |
+| ------------------------- | ----------- |
+| Responsive Navbar         | ✅           |
+| Floating Navbar Animation | ✅           |
+| Multi-page Website        | ✅           |
+| Register Validation       | In Progress |
+| Responsive Layout         | ✅           |
+| External CSS              | ✅           |
+| JavaScript Interaction    | ✅           |
+| Course Cards              | ✅           |
+| Career Section            | ✅           |
+| About Section             | ✅           |
+| Footer                    | ✅           |
+
+---
+
+# 11. Remaining Tasks
+
+## High Priority
+
+* Complete JavaScript validation
+* Test mobile responsiveness
+* Add course images
+* Improve responsive spacing
+
+## Medium Priority
+
+* Add hover polish
+* Add section animations
+* Add active nav state
+* Add better form feedback
+
+## Low Priority
+
+* Scroll reveal animations
+* Micro interactions
+* Extra visual polish
+
+---
+
+# 12. Final Evaluation
+
+## Overall Project Direction
+
+The project already demonstrates a strong premium visual direction inspired by modern startup websites such as Zoox. The implementation quality is above average for a standard student project due to:
+
+* Advanced navbar interactions
+* Strong typography hierarchy
+* Consistent dark visual identity
+* Modern UI direction
+* Smooth transitions and interactions
+
+## Current Project State
+
+| Category              | Evaluation       |
+| --------------------- | ---------------- |
+| UI Design             | Strong           |
+| UX Structure          | Strong           |
+| Technical Requirement | Mostly Completed |
+| JavaScript Quality    | Above Average    |
+| Responsive Design     | Good             |
+| HCI Principle         | Good             |
+| Final Polish          | Still Needed     |
+
+## Final Recommendation
+
+Focus on:
+
+1. Completing validation
+2. Improving responsive consistency
+3. Adding visual content
+4. Polishing spacing and animations
+
+The project already has a strong foundation and can become a high-quality submission with final polishing and testing.

@@ -5,14 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Course Detail - VisualSkill</title>
     <link rel="stylesheet" href="css/style.css" />
-    <script src="js/validation.js" defer></script>
+    <script src="js/main.js" defer></script>
     <script src="js/course-detail.js" defer></script>
   </head>
 
   <body>
     <div class="page-transition" aria-hidden="true"></div>
     <header>
-      <nav class="navbar" id="navbar">
+      <nav class="navbar" id="navbar" aria-label="Main navigation">
         <a href="index.html" class="logo" id="logoBtn">VisualSkill</a>
 
         <ul class="nav-links" id="navLinks">
@@ -24,8 +24,35 @@
         </ul>
       </nav>
 
-      <a href="#" class="logo-float" id="logoFloat">VisualSkill</a>
+      <a href="index.html" class="logo-float" id="logoFloat">VisualSkill</a>
     </header>
+
+    <aside class="social-rail" aria-label="VisualSkill social links">
+      <a
+        href="https://discord.gg/H4Hcwb9HX"
+        target="_blank"
+        rel="noopener"
+        aria-label="Join Discord"
+      >
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path
+            d="M20.32 4.37a19.8 19.8 0 0 0-4.89-1.53.07.07 0 0 0-.08.04c-.21.38-.45.88-.62 1.27a18.27 18.27 0 0 0-5.43 0c-.17-.4-.42-.9-.63-1.27a.08.08 0 0 0-.08-.04 19.74 19.74 0 0 0-4.9 1.53.07.07 0 0 0-.03.03C.53 9.06-.32 13.58.1 18.04a.08.08 0 0 0 .03.06 19.9 19.9 0 0 0 6 3.03.08.08 0 0 0 .09-.03c.46-.62.87-1.27 1.23-1.96a.08.08 0 0 0-.05-.11 12.96 12.96 0 0 1-1.87-.9.08.08 0 0 1-.01-.13c.13-.1.26-.2.38-.3a.08.08 0 0 1 .08-.01c3.93 1.8 8.18 1.8 12.07 0a.08.08 0 0 1 .09.01c.12.1.25.2.38.3a.08.08 0 0 1-.01.13c-.6.35-1.23.65-1.87.9a.08.08 0 0 0-.05.11c.36.69.77 1.34 1.23 1.96a.08.08 0 0 0 .09.03 19.87 19.87 0 0 0 6.01-3.03.08.08 0 0 0 .03-.06c.5-5.16-.84-9.64-3.55-13.62a.06.06 0 0 0-.03-.03ZM8.02 15.33c-1.18 0-2.15-1.08-2.15-2.4 0-1.33.95-2.4 2.15-2.4 1.2 0 2.16 1.08 2.15 2.4 0 1.32-.96 2.4-2.15 2.4Zm7.96 0c-1.19 0-2.15-1.08-2.15-2.4 0-1.33.95-2.4 2.15-2.4 1.2 0 2.16 1.08 2.15 2.4 0 1.32-.95 2.4-2.15 2.4Z"
+          />
+        </svg>
+      </a>
+      <a
+        href="https://www.youtube.com"
+        target="_blank"
+        rel="noopener"
+        aria-label="YouTube"
+      >
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path
+            d="M23.5 6.2a2.95 2.95 0 0 0-2.08-2.08C19.56 3.6 12 3.6 12 3.6s-7.56 0-9.42.52A2.95 2.95 0 0 0 .5 6.2 31.3 31.3 0 0 0 0 12a31.3 31.3 0 0 0 .5 5.8 2.95 2.95 0 0 0 2.08 2.08C4.44 20.4 12 20.4 12 20.4s7.56 0 9.42-.52a2.95 2.95 0 0 0 2.08-2.08A31.3 31.3 0 0 0 24 12a31.3 31.3 0 0 0-.5-5.8ZM9.6 15.62V8.38L16.1 12 9.6 15.62Z"
+          />
+        </svg>
+      </a>
+    </aside>
 
     <main class="course-detail-page section-reveal">
       <section class="course-detail-top">
@@ -33,7 +60,7 @@
           <div class="course-main-preview">
             <img
               id="courseMainImage"
-              src="Assets/images/aboutimage1.jpg"
+              src="https://images.unsplash.com/photo-1535223289827-42f1e9919769?auto=format&fit=crop&w=1400&q=80"
               alt="Course portfolio preview"
             />
           </div>
@@ -50,9 +77,7 @@
             <strong id="courseModules">6 Modules</strong>
           </div>
 
-          <a href="register.html" class="btn-primary course-enroll-btn"
-            >Start Learning</a
-          >
+          <a href="register.html" class="btn-primary course-enroll-btn">Start Learning</a>
 
           <div class="course-small-info">
             <p>Portfolio result included</p>
@@ -64,7 +89,7 @@
 
       <section class="course-overview-panel">
         <div class="course-overview-heading">
-          <div class="overview-icon">□</div>
+          <div class="overview-icon">&#9633;</div>
           <div>
             <h2>Overview</h2>
             <p>Detailed features and learning information</p>
@@ -90,28 +115,46 @@
         <h2>Explore More Courses</h2>
 
         <div class="course-container">
-          <a
-            class="course-card course-link-card"
-            href="course-detail.html?course=blender-beginner"
-          >
-            <h3>Blender Beginner</h3>
-            <p>Start your 3D journey with basic tools and modeling.</p>
+          <a class="course-card course-link-card" href="course-detail.html?course=blender-beginner">
+            <div class="card-image">
+              <img
+                src="https://images.unsplash.com/photo-1535223289827-42f1e9919769?auto=format&fit=crop&w=1200&q=80"
+                alt="Blender Beginner related course preview"
+                loading="lazy"
+              />
+            </div>
+            <div class="course-card-content">
+              <h3>Blender Beginner</h3>
+              <p>Start your 3D journey with basic tools and modeling.</p>
+            </div>
           </a>
 
-          <a
-            class="course-card course-link-card"
-            href="course-detail.html?course=hard-surface"
-          >
-            <h3>Hard Surface Modeling</h3>
-            <p>Create detailed mechanical and sci-fi assets.</p>
+          <a class="course-card course-link-card" href="course-detail.html?course=hard-surface">
+            <div class="card-image">
+              <img
+                src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80"
+                alt="Hard Surface Modeling related course preview"
+                loading="lazy"
+              />
+            </div>
+            <div class="course-card-content">
+              <h3>Hard Surface Modeling</h3>
+              <p>Create detailed mechanical and sci-fi assets.</p>
+            </div>
           </a>
 
-          <a
-            class="course-card course-link-card"
-            href="course-detail.html?course=lighting-rendering"
-          >
-            <h3>Lighting & Rendering</h3>
-            <p>Produce cinematic and realistic lighting.</p>
+          <a class="course-card course-link-card" href="course-detail.html?course=lighting-rendering">
+            <div class="card-image">
+              <img
+                src="https://images.unsplash.com/photo-1484417894907-623942c8ee29?auto=format&fit=crop&w=1200&q=80"
+                alt="Lighting and rendering related course preview"
+                loading="lazy"
+              />
+            </div>
+            <div class="course-card-content">
+              <h3>Lighting & Rendering</h3>
+              <p>Produce cinematic and realistic lighting.</p>
+            </div>
           </a>
         </div>
       </section>
@@ -131,8 +174,30 @@
           </p>
 
           <div class="footer-social">
-            <a href="#" aria-label="Discord">D</a>
-            <a href="#" aria-label="YouTube">Y</a>
+            <a
+              href="https://discord.gg/H4Hcwb9HX"
+              target="_blank"
+              rel="noopener"
+              aria-label="Discord"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M20.32 4.37a19.8 19.8 0 0 0-4.89-1.53.07.07 0 0 0-.08.04c-.21.38-.45.88-.62 1.27a18.27 18.27 0 0 0-5.43 0c-.17-.4-.42-.9-.63-1.27a.08.08 0 0 0-.08-.04 19.74 19.74 0 0 0-4.9 1.53.07.07 0 0 0-.03.03C.53 9.06-.32 13.58.1 18.04a.08.08 0 0 0 .03.06 19.9 19.9 0 0 0 6 3.03.08.08 0 0 0 .09-.03c.46-.62.87-1.27 1.23-1.96a.08.08 0 0 0-.05-.11 12.96 12.96 0 0 1-1.87-.9.08.08 0 0 1-.01-.13c.13-.1.26-.2.38-.3a.08.08 0 0 1 .08-.01c3.93 1.8 8.18 1.8 12.07 0a.08.08 0 0 1 .09.01c.12.1.25.2.38.3a.08.08 0 0 1-.01.13c-.6.35-1.23.65-1.87.9a.08.08 0 0 0-.05.11c.36.69.77 1.34 1.23 1.96a.08.08 0 0 0 .09.03 19.87 19.87 0 0 0 6.01-3.03.08.08 0 0 0 .03-.06c.5-5.16-.84-9.64-3.55-13.62a.06.06 0 0 0-.03-.03ZM8.02 15.33c-1.18 0-2.15-1.08-2.15-2.4 0-1.33.95-2.4 2.15-2.4 1.2 0 2.16 1.08 2.15 2.4 0 1.32-.96 2.4-2.15 2.4Zm7.96 0c-1.19 0-2.15-1.08-2.15-2.4 0-1.33.95-2.4 2.15-2.4 1.2 0 2.16 1.08 2.15 2.4 0 1.32-.95 2.4-2.15 2.4Z"
+                />
+              </svg>
+            </a>
+            <a
+              href="https://www.youtube.com"
+              target="_blank"
+              rel="noopener"
+              aria-label="YouTube"
+            >
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M23.5 6.2a2.95 2.95 0 0 0-2.08-2.08C19.56 3.6 12 3.6 12 3.6s-7.56 0-9.42.52A2.95 2.95 0 0 0 .5 6.2 31.3 31.3 0 0 0 0 12a31.3 31.3 0 0 0 .5 5.8 2.95 2.95 0 0 0 2.08 2.08C4.44 20.4 12 20.4 12 20.4s7.56 0 9.42-.52a2.95 2.95 0 0 0 2.08-2.08A31.3 31.3 0 0 0 24 12a31.3 31.3 0 0 0-.5-5.8ZM9.6 15.62V8.38L16.1 12 9.6 15.62Z"
+                />
+              </svg>
+            </a>
           </div>
         </div>
 
@@ -146,9 +211,7 @@
 
         <div class="footer-column">
           <h3>Learning</h3>
-          <a href="course-detail.html?course=blender-beginner"
-            >Blender Beginner</a
-          >
+          <a href="course-detail.html?course=blender-beginner">Blender Beginner</a>
           <a href="course-detail.html?course=hard-surface">Hard Surface</a>
           <a href="course-detail.html?course=lighting-rendering">Lighting</a>
           <a href="course-detail.html?course=environment-design">Environment</a>
@@ -156,12 +219,12 @@
 
         <div class="footer-discord">
           <h3>Community</h3>
-          <a href="#" class="footer-discord-btn">Join Discord</a>
+          <a href="https://discord.gg/H4Hcwb9HX" target="_blank" rel="noopener" class="footer-discord-btn">Join Discord</a>
         </div>
       </div>
 
       <div class="footer-bottom">
-        <p>© 2026 VisualSkill. All rights reserved.</p>
+        <p>&copy; 2026 VisualSkill. All rights reserved.</p>
       </div>
     </footer>
   </body>

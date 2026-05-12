@@ -1,0 +1,62 @@
+Tolong bantu revisi dan improve seluruh website portfolio/course 3D-ku dengan detail berikut:
+
+1. Lengkapi semua section dan card yang masih kosong dengan gambar berkualitas dari Unsplash.
+
+* Gunakan image yang cinematic, modern, dark aesthetic, creative workspace, 3D artist, editing setup, filmmaker, dan digital creator vibes.
+* Semua image harus responsive dan konsisten secara visual.
+
+2. Perbaiki dan rapikan seluruh code HTML, CSS, dan JavaScript:
+
+* Bersihkan code yang redundant.
+* Rapikan struktur section.
+* Perbaiki naming class yang berantakan.
+* Tingkatkan responsiveness mobile & tablet.
+* Tambahkan hover animation dan smooth transition yang modern.
+* Pastikan spacing, alignment, dan hierarchy lebih rapi.
+
+3. Hapus card/section yang mengarah ke “Courses Access” di halaman Home karena tidak diperlukan.
+
+4. Perjelas section/form “From Basic to Cinematic”:
+
+* Tambahkan penjelasan yang lebih kuat tentang journey belajar.
+* Berikan visual hierarchy yang jelas.
+* Tambahkan subtitle/deskripsi yang lebih engaging dan cinematic.
+* Buat section ini terasa premium dan profesional.
+
+5. Section “Start Your 3D Career” terasa terlalu kosong dan hampa:
+
+* Tambahkan visual pendukung.
+* Tambahkan short description yang inspiring.
+* Tambahkan CTA button.
+* Buat layout lebih hidup dengan cards/icon/stats/testimonials atau visual element lain.
+
+6. Halaman “Career” terlalu kosong:
+
+* Tambahkan section portfolio/work showcase.
+* Tambahkan CTA button seperti:
+
+  * “Hire Me”
+  * “View Portfolio”
+  * “Let’s Work Together”
+* Tambahkan contact/social section yang lebih profesional.
+* Buat tampilannya lebih menarik dan tidak flat.
+
+7. Tingkatkan overall UI/UX:
+
+* Buat desain terasa lebih cinematic, premium, futuristic, dan modern.
+* Gunakan animasi ringan seperti fade-up, glow, hover scale, parallax, atau blur effects.
+* Pastikan typography lebih clean dan profesional.
+* Gunakan color palette yang konsisten dengan tema cinematic/3D creator.
+
+8. Jika memungkinkan:
+
+* Tambahkan loading animation.
+* Tambahkan active navbar indicator.
+* Tambahkan smooth scrolling.
+* Tambahkan reveal animation saat scroll.
+* Tambahkan gradient overlay pada hero image/video.
+
+9. Semua asset gambar gunakan link Unsplash agar mudah dipakai langsung.
+
+Fokus utama:
+Website harus terasa seperti portfolio/course platform creator 3D profesional yang cinematic, modern, immersive, dan tidak kosong.
